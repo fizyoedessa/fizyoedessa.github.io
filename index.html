@@ -67,7 +67,7 @@ nav .links a:hover{color:var(--cream)}
 </head>
 <body>
 <nav aria-label="Ana menü"><div class="wrap">
-<a class="brand" href="#top">Fizyoterapist <span>Hasan Acı</span></a>
+<a class="brand" href="/">Fizyoterapist <span>Hasan Acı</span></a>
 <div class="links"><a href="#hizmetler">Hizmetler</a><a href="#evde">Evde fizyoterapi</a><a href="#sikayetler">Şikâyetler</a><a href="/blog/">Blog</a><a href="#surec">Süreç</a><a href="#iletisim">Saatler ve ulaşım</a></div>
 <a class="btn b-amber" href="tel:+905327043796" style="min-height:40px;padding:8px 16px;font-size:15px">0532 704 37 96</a>
 </div></nav>
@@ -318,6 +318,7 @@ footer p+p{margin-top:6px}
 .bar{display:none}
 @media(max-width:600px){nav .links,nav .btn{display:none}.bar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;position:fixed;left:0;right:0;bottom:0;z-index:6;padding:8px 10px calc(8px + env(safe-area-inset-bottom,0px));background:var(--deep);border-top:1px solid #24342f}.bar a{min-height:48px;display:grid;place-items:center;border-radius:12px;text-decoration:none;font-weight:600;font-size:15px;color:var(--cream);background:#16262298}.bar a.main{background:var(--amber);color:#1b1408}body{padding-bottom:76px}footer .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
+<script>(()=>{const clean=()=>{if(location.hash)history.replaceState(null,"",location.pathname+location.search)};addEventListener("load",()=>setTimeout(clean,600));document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const id=a.getAttribute("href").slice(1),el=id&&document.getElementById(id);if(!el)return;e.preventDefault();el.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});clean()})})();</script>
 <style id="mobil">
 @media(max-width:600px){
 nav{position:static}
