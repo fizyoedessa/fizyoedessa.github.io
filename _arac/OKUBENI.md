@@ -23,9 +23,11 @@ Bu klasör sitede yayınlanmaz (GitHub Pages `_` ile başlayan klasörleri sunma
    adres: url-adi
    aciklama: Google'da görünecek kısa açıklama
    tarih: YYYY-AA-GG   (yayın günü)
+   kaynak: Kaynağın adı | https://...   (her kaynak ayrı satır; sayfası açılıp kontrol edilmiş güvenilir kaynaklar)
    bolge: Boyun
    ---
-   Gövde (markdown; ## ara başlıklar). "Randevu" bölümü ve sondaki uyarı notu derleyici tarafından eklenir.
+   Gövde (markdown; ## ara başlıklar). Sondaki uyarı notu ve "Kaynaklar" listesi derleyici tarafından eklenir.
+   Hasan Bey yazılarda "Randevu" bölümü ve Google açıklamasının sonuna isim cümlesi istemiyor.
    ```
 
 3. Depo kökünde: `pip install markdown` (gerekirse) ve `python3 _arac/blog.py`

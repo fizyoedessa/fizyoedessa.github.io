@@ -24,8 +24,18 @@ def tr_tarih(d):
 def oku(p):
     s = open(p, encoding='utf-8').read()
     m = re.match(r'---\n(.*?)\n---\n(.*)', s, re.S)
-    meta = dict(l.split(':', 1) for l in m.group(1).splitlines() if ':' in l)
-    meta = {k.strip(): v.strip() for k, v in meta.items()}
+    meta, kaynaklar = {}, []
+    for l in m.group(1).splitlines():
+        if ':' not in l:
+            continue
+        k, v = l.split(':', 1)
+        if k.strip() == 'kaynak':
+            ad, _, url = v.strip().rpartition(' | ')
+            assert url.startswith('http'), f'{p}: kaynak satırı "Başlık | URL" olmalı'
+            kaynaklar.append((ad.strip(), url.strip()))
+        else:
+            meta[k.strip()] = v.strip()
+    meta['kaynaklar'] = kaynaklar
     meta['govde'] = m.group(2).strip()
     for k in ('baslik', 'adres', 'aciklama', 'tarih'):
         assert meta.get(k), f'{p}: "{k}" eksik'
@@ -50,6 +60,7 @@ BLOG_CSS = '''
 .post .gov ul{padding-left:22px;margin:12px 0}.post .gov li{margin:6px 0}
 .post .gov p:first-child{font-size:18.5px}
 .not{margin-top:26px;border-left:3px solid var(--amber);padding:4px 0 4px 16px;color:var(--soft);font-size:15.5px}
+.kay{margin-top:30px;font-size:15px}.kay h2{font-size:20px}.kay ol{padding-left:22px;margin-top:8px}.kay li{margin:6px 0;color:var(--soft)}.kay a{color:var(--soft)}
 .cta2{margin-top:30px;border-radius:18px;background:var(--deep);color:var(--cream);padding:24px}
 .cta2 p{color:#cfd6d2;margin:8px 0 16px}
 .cta2 .row{display:flex;flex-wrap:wrap;gap:10px}
@@ -121,6 +132,9 @@ for y in yazilar:
     yol = f"/blog/{y['adres']}/"
     konu = y['baslik'].split(' nedir')[0].split(',')[0]
     wa = WA + html.escape(f"Merhaba, {konu.lower()} ile ilgili hekimimin planıyla fizyoterapi randevusu almak istiyorum.")
+    kaynak_html = ('<section class="kay"><h2>Kaynaklar</h2><ol>' + ''.join(
+        f'<li><a href="{html.escape(u)}" rel="noopener" target="_blank">{html.escape(a)}</a></li>' for a, u in y['kaynaklar'])
+        + '</ol></section>') if y['kaynaklar'] else ''
     ilgili = [z for z in yazilar if z is not y][:3]
     kartlar = ''.join(f'<a class="kart" href="/blog/{z["adres"]}/"><h3>{html.escape(z["baslik"])}</h3></a>' for z in ilgili)
     govde = f'''<article class="post">
@@ -128,16 +142,15 @@ for y in yazilar:
 <h1>{html.escape(y['baslik'])}</h1>
 <p class="meta">Fizyoterapist Hasan Acı · {tr_tarih(y['tarih'])}</p>
 <div class="gov">{markdown.markdown(y['govde'])}</div>
-<p class="not">Tanıyı hekiminiz koyar; fizyoterapi onun planına göre yapılır. Bu yazı genel bilgilendirme amaçlıdır; tanı ve tedavi yerine geçmez.</p>
-<div class="cta2"><h2 style="font-size:22px">Randevu</h2>
-<p>Hekiminizin değerlendirmesinden sonra Çekmeköy'deki seanslar ya da evde fizyoterapi için randevu alabilirsiniz.</p>
-<div class="row"><a class="btn b-amber" href="{wa}">WhatsApp'tan randevu</a><a class="btn b-line" href="tel:+905327043796">0532 704 37 96</a></div></div>
+<p class="not">Bu yazı genel bilgilendirme amaçlıdır; tanı ve tedavi yerine geçmez.</p>
+{kaynak_html}
 </article>
 {f'<section class="ilgili"><h2>Diğer yazılar</h2><div class="liste">{kartlar}</div></section>' if kartlar else ''}'''
     ld = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'Article', 'headline': y['baslik'], 'description': y['aciklama'],
          'datePublished': y['tarih'], 'dateModified': y.get('guncelleme', y['tarih']),
          'inLanguage': 'tr-TR', 'mainEntityOfPage': SITE + yol, 'image': SITE + '/og.png',
+         'citation': [u for _, u in y['kaynaklar']],
          'author': {'@type': 'Person', 'name': 'Hasan Acı', 'jobTitle': 'Fizyoterapist', 'url': SITE + '/', **yazar},
          'publisher': {'@type': 'Physiotherapy', 'name': 'Fizyoterapist Hasan Acı', 'url': SITE + '/', **isletme}},
         {'@type': 'BreadcrumbList', 'itemListElement': [
