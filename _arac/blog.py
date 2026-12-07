@@ -61,12 +61,10 @@ BLOG_CSS = '''
 .ilgili{max-width:760px;margin:44px auto 0}.ilgili h2{font-size:22px}
 footer.band{font-size:14px}
 footer p+p{margin-top:6px}
-.bar{display:none}
-@media(max-width:600px){.bar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;position:fixed;left:0;right:0;bottom:0;z-index:6;
-padding:8px 10px calc(8px + env(safe-area-inset-bottom,0px));background:var(--deep);border-top:1px solid #24342f}
-.bar a{min-height:48px;display:grid;place-items:center;border-radius:12px;text-decoration:none;font-weight:600;font-size:15px;color:var(--cream);background:#16262298}
-.bar a.main{background:var(--amber);color:#1b1408}footer.band{padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))}
-nav .btn{display:none}nav .links{display:flex;flex-wrap:nowrap;overflow-x:auto;width:100%;gap:20px;scrollbar-width:none}
+.fab{position:fixed;z-index:20;bottom:calc(20px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:9px;height:56px;padding:0 22px 0 18px;border-radius:999px;font:700 16px Inter,system-ui,sans-serif;text-decoration:none;box-shadow:0 8px 24px #0007}
+.fab svg{width:24px;height:24px;flex:none}.fab.wa{right:20px;background:#25D366;color:#05301a}.fab.yol{left:20px;background:var(--amber);color:#1b1408}
+@media(max-width:600px){.fab{width:58px;height:58px;padding:0;justify-content:center;bottom:calc(16px + env(safe-area-inset-bottom,0px))}.fab span{display:none}.fab svg{width:27px;height:27px}.fab.wa{right:16px}.fab.yol{left:16px}footer.band{padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))}
+nav .wrap{padding:10px 16px 4px;gap:4px}nav .btn{min-height:38px!important;padding:6px 12px!important;font-size:14px!important}nav .links{order:2;display:flex;flex-wrap:nowrap;overflow-x:auto;width:100%;gap:20px;scrollbar-width:none}
 nav .links::-webkit-scrollbar{display:none}nav .links a{flex:none;white-space:nowrap}.post .gov{font-size:16.5px}}
 '''
 
@@ -109,7 +107,7 @@ def sayfa(baslik, aciklama, yol, govde, ld, tur='article'):
 <p class="soft">Bu sitedeki bilgiler genel bilgilendirme amaçlıdır; tanı ve tedavi yerine geçmez. Şikâyetiniz varsa bir sağlık profesyoneline danışın. <a href="/#kvkk">KVKK aydınlatma metni</a></p>
 <p class="soft"><a href="https://www.instagram.com/fzt.hasanaci/">Instagram</a> · <a href="https://www.youtube.com/@fzt.hasanaci">YouTube</a></p>
 </div></div></footer>
-<div class="bar" aria-label="Hızlı iletişim"><a class="main" href="tel:+905327043796">Telefon</a><a href="{WA}{html.escape('Merhaba, randevu almak istiyorum.')}">Randevu</a><a href="https://maps.google.com/maps?cid=14476428872318272620">Harita</a></div>
+<a class="fab yol" href="https://www.google.com/maps/dir/?api=1&amp;destination=Fizyoterapist+Hasan+ACI+%C3%87ekmek%C3%B6y&amp;destination_place_id=ChIJTSI-hIXPyhQRbES9Jlyb5sg" aria-label="Yol tarifi al"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 21 3l-8 18-2-8-8-2z"/></svg><span>Yol tarifi</span></a><a class="fab wa" href="{WA}{html.escape('Merhaba, randevu almak istiyorum.')}" aria-label="WhatsApp'tan randevu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg><span>WhatsApp</span></a>
 </body>
 </html>
 '''
