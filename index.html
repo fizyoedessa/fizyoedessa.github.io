@@ -176,7 +176,7 @@ nav .links a:hover{color:var(--cream)}
 @media(max-width:600px){.svc{grid-template-columns:44px minmax(0,1fr);padding:20px}.svc svg{width:44px;height:44px}}
 </style>
 <section class="band" id="hizmetler"><div class="wrap">
-<div class="head"><h2>Çekmeköy fizyoterapi seanslarında neler yapılıyor</h2><p>Her seans birebir ve randevuyla yapılır. Program, hekiminizin değerlendirmesine ve sizin günlük hayatınıza göre hazırlanır.</p></div>
+<div class="head"><h2>Kişiye özel seanslar</h2><p>Her seans birebir ve randevuyla yapılır. Program, hekiminizin değerlendirmesine ve sizin günlük hayatınıza göre hazırlanır.</p></div>
 <div class="grid2">
 <article class="svc"><svg viewBox="0 0 56 56" fill="none" stroke-linecap="round" stroke-width="2.5"><circle cx="28" cy="28" r="26" stroke="var(--line)"/><path d="M15 33c4-6 9-9 13-9s9 3 13 9" stroke="var(--mint)"/><path d="M20 22c2 3 2 6 0 9M28 18c2 3 2 7 0 10M36 22c2 3 2 6 0 9" stroke="var(--amber)"/></svg><div><h3>Manuel terapi</h3><p>Eklem ve yumuşak dokuya yönelik elle uygulanan teknikler. Hareket açıklığını ve rahat hareket etmeyi desteklemeyi amaçlar.</p></div></article>
 <article class="svc"><svg viewBox="0 0 56 56" fill="none" stroke-linecap="round" stroke-width="2.5"><circle cx="28" cy="28" r="26" stroke="var(--line)"/><path d="M17 40 39 16" stroke="var(--ink)" stroke-width="7" opacity=".18"/><path d="M14 38c6-2 9-7 14-12s9-8 14-9" stroke="var(--amber)" stroke-width="5"/></svg><div><h3>Kinezyolojik bantlama</h3><p>Seans programının bir parçası olarak, gerektiğinde uygulanan elastik bantlama.</p></div></article>
@@ -416,7 +416,7 @@ acts.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)retur
  acts.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
  const r=R[cur],what=pick>=0?r.c[pick]:r.n+' bölgesindeki şikâyetim';
  if(b.dataset.a==='evet'){
-  res.textContent='Randevuya hekim raporunuzu ya da yazınızı getirin.';res.hidden=false;
+  res.textContent='';res.hidden=true;
   const old=acts.querySelector('a.wa');if(old)old.remove();
   const a=document.createElement('a');a.className='wa';a.textContent='WhatsApp\'tan randevu';
   a.href=WA+encodeURIComponent(`Merhaba, ${what.toLocaleLowerCase('tr')} için hekimimin planıyla fizyoterapi randevusu almak istiyorum.`);acts.appendChild(a);
