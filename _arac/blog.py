@@ -11,6 +11,7 @@ import glob, html, json, os, re, datetime
 import markdown
 
 SITE = 'https://hasanaci.com'
+MENU = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'menu.html'), encoding='utf-8').read()
 WA = 'https://wa.me/905327043796?text='
 AYLAR = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos',
          'Eylül', 'Ekim', 'Kasım', 'Aralık']
@@ -108,8 +109,9 @@ def sayfa(baslik, aciklama, yol, govde, ld, tur='article'):
 </head>
 <body>
 <nav aria-label="Ana menü"><div class="wrap">
+<button type="button" class="menu-ac" aria-expanded="false" aria-label="Menüyü aç"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
 <a class="brand" href="/">Fizyoterapist <span>Hasan Acı</span></a>
-<div class="links"><a href="/#hizmetler">Hizmetler</a><a href="/#evde">Evde fizyoterapi</a><a href="/#sikayetler">Şikâyetler</a><a href="/blog/">Blog</a><a href="/#iletisim">Saatler ve ulaşım</a></div>
+<div class="links"><a href="/#hizmetler">Hizmetler</a><a href="/#sikayetler">Şikâyetler</a><a href="/blog/">Blog</a><a href="/#iletisim">Saatler ve ulaşım</a></div>
 <a class="btn b-amber" href="tel:+905327043796" style="min-height:40px;padding:8px 16px;font-size:15px">0532 704 37 96</a>
 </div></nav>
 <main class="band">{govde}</main>
@@ -119,7 +121,7 @@ def sayfa(baslik, aciklama, yol, govde, ld, tur='article'):
 <p class="soft"><a href="https://www.instagram.com/fzt.hasanaci/">Instagram</a> · <a href="https://www.youtube.com/@fzt.hasanaci">YouTube</a></p>
 </div></div></footer>
 <a class="fab yol" href="https://www.google.com/maps/dir/?api=1&amp;destination=Fizyoterapist+Hasan+ACI+%C3%87ekmek%C3%B6y&amp;destination_place_id=ChIJTSI-hIXPyhQRbES9Jlyb5sg" aria-label="Yol tarifi al"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 21 3l-8 18-2-8-8-2z"/></svg><span>Yol tarifi</span></a><a class="fab wa" href="{WA}{html.escape('Merhaba, randevu almak istiyorum.')}" aria-label="WhatsApp'tan randevu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg><span>WhatsApp</span></a>
-</body>
+{MENU}</body>
 </html>
 '''
 
