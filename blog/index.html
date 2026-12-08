@@ -92,8 +92,9 @@ nav .links::-webkit-scrollbar{display:none}nav .links a{flex:none;white-space:no
 </head>
 <body>
 <nav aria-label="Ana menü"><div class="wrap">
+<button type="button" class="menu-ac" aria-expanded="false" aria-label="Menüyü aç"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
 <a class="brand" href="/">Fizyoterapist <span>Hasan Acı</span></a>
-<div class="links"><a href="/#hizmetler">Hizmetler</a><a href="/#evde">Evde fizyoterapi</a><a href="/#sikayetler">Şikâyetler</a><a href="/blog/">Blog</a><a href="/#iletisim">Saatler ve ulaşım</a></div>
+<div class="links"><a href="/#hizmetler">Hizmetler</a><a href="/#sikayetler">Şikâyetler</a><a href="/blog/">Blog</a><a href="/#iletisim">Saatler ve ulaşım</a></div>
 <a class="btn b-amber" href="tel:+905327043796" style="min-height:40px;padding:8px 16px;font-size:15px">0532 704 37 96</a>
 </div></nav>
 <main class="band"><div class="post" style="max-width:860px">
@@ -107,5 +108,56 @@ nav .links::-webkit-scrollbar{display:none}nav .links a{flex:none;white-space:no
 <p class="soft"><a href="https://www.instagram.com/fzt.hasanaci/">Instagram</a> · <a href="https://www.youtube.com/@fzt.hasanaci">YouTube</a></p>
 </div></div></footer>
 <a class="fab yol" href="https://www.google.com/maps/dir/?api=1&amp;destination=Fizyoterapist+Hasan+ACI+%C3%87ekmek%C3%B6y&amp;destination_place_id=ChIJTSI-hIXPyhQRbES9Jlyb5sg" aria-label="Yol tarifi al"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 21 3l-8 18-2-8-8-2z"/></svg><span>Yol tarifi</span></a><a class="fab wa" href="https://wa.me/905327043796?text=Merhaba, randevu almak istiyorum." aria-label="WhatsApp'tan randevu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg><span>WhatsApp</span></a>
+<div class="perde" aria-hidden="true"></div>
+<style id="yan-menu">
+.menu-ac,.perde{display:none}
+@media(min-width:1000px){
+html body{padding-left:236px}
+html body nav{position:fixed;left:0;top:0;bottom:0;width:236px;border-bottom:0;border-right:1px solid #1e2e2a;overflow-y:auto;z-index:30;backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--deep)}
+html body nav .wrap{flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:26px;padding:30px 18px 24px;min-height:100%;max-width:none;margin:0}
+html body nav .brand{font-size:19px;line-height:1.25;white-space:normal;margin:0 12px}
+html body nav .brand span{display:block}
+html body nav .links{display:flex;flex-direction:column;flex-wrap:nowrap;gap:2px}
+html body nav .links a{display:block;padding:11px 12px;border-radius:10px;font-size:15.5px;color:#cfd6d2}
+html body nav .links a:hover{background:#ffffff0f;color:var(--cream)}
+html body nav .links a.on{background:#7fd1b91f;color:var(--cream);box-shadow:inset 3px 0 0 var(--mint)}
+html body nav .btn{margin-top:auto;justify-content:center}
+html body .fab.yol{left:256px}
+}
+@media(max-width:999.98px){
+html body nav{position:sticky;top:0;z-index:30;backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--deep)}
+html body nav .wrap{flex-wrap:nowrap;align-items:center;gap:10px;padding:8px 12px}
+html body .menu-ac{display:grid;place-items:center;flex:none;width:44px;height:44px;padding:0;border-radius:12px;border:1.5px solid #33453f;background:transparent;color:var(--cream);cursor:pointer}
+html body .menu-ac:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+html body nav .brand{margin-right:auto;min-width:0;font-size:16px;overflow:hidden;text-overflow:ellipsis}
+html body nav .btn{display:inline-flex!important;flex:none}
+html body nav .links{position:fixed;left:0;top:0;bottom:0;z-index:61;order:0!important;display:flex!important;flex-direction:column;flex-wrap:nowrap!important;gap:2px!important;width:min(300px,84vw)!important;overflow-x:hidden!important;overflow-y:auto!important;padding:calc(18px + env(safe-area-inset-top,0px)) 14px 24px;background:#0f1f1b;border-right:1px solid #24342f;box-shadow:12px 0 40px #0008;transform:translateX(-104%);visibility:hidden;transition:transform .25s ease,visibility 0s linear .25s}
+html body nav .links::before{content:"Menü";padding:6px 12px 14px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#9fb0aa}
+html body nav .links a{display:block;padding:14px 12px!important;border-radius:10px;font-size:17px!important;white-space:normal!important;color:#e6e2d8}
+html body nav .links a.on{background:#7fd1b91f;box-shadow:inset 3px 0 0 var(--mint)}
+html.menu-acik body nav{z-index:62}
+html.menu-acik body nav .links{transform:none;visibility:visible;transition:transform .25s ease,visibility 0s}
+html body .perde{display:block;position:fixed;inset:0;z-index:60;background:#000a;opacity:0;pointer-events:none;transition:opacity .25s}
+html.menu-acik body .perde{opacity:1;pointer-events:auto}
+html.menu-acik body{overflow:hidden}
+section[id]{scroll-margin-top:68px}
+}
+@media(max-width:600px){html body nav .brand{font-size:15px;line-height:1.15;white-space:normal;overflow:visible}html body nav .brand span{display:block}}
+@media(prefers-reduced-motion:reduce){html body nav .links,html body .perde{transition:none!important}}
+</style>
+<script>(()=>{const h=document.documentElement,b=document.querySelector('.menu-ac'),p=document.querySelector('.perde'),L=document.querySelector('nav .links');if(!b||!L)return;
+L.id='ana-menu';b.setAttribute('aria-controls','ana-menu');
+const isOpen=()=>h.classList.contains('menu-acik');
+const set=o=>{h.classList.toggle('menu-acik',o);b.setAttribute('aria-expanded',String(o));b.setAttribute('aria-label',o?'Menüyü kapat':'Menüyü aç');if(o){const f=L.querySelector('a');f&&f.focus({preventScroll:true})}};
+b.addEventListener('click',()=>set(!isOpen()));
+p.addEventListener('click',()=>set(false));
+L.addEventListener('click',e=>{if(e.target.closest('a')&&isOpen())set(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&isOpen()){set(false);b.focus()}});
+const mq=matchMedia('(min-width:1000px)');mq.addEventListener&&mq.addEventListener('change',()=>set(false));
+const as=[...L.querySelectorAll('a')],home=location.pathname==='/'||location.pathname==='/index.html',map=new Map();
+as.forEach(a=>{const r=a.getAttribute('href')||'';if(r==='/blog/'&&location.pathname.startsWith('/blog'))a.classList.add('on');
+ const id=r.startsWith('#')?r.slice(1):(home&&r.startsWith('/#')?r.slice(2):'');const el=id&&document.getElementById(id);if(el)map.set(el,a)});
+if(map.size&&'IntersectionObserver'in window){const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){as.forEach(x=>x.classList.remove('on'));map.get(e.target).classList.add('on')}})},{rootMargin:'-35% 0px -60% 0px'});map.forEach((a,el)=>io.observe(el))}
+})();</script>
 </body>
 </html>
