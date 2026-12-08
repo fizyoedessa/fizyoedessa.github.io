@@ -4,21 +4,19 @@ Bu klasör sitede yayınlanmaz (GitHub Pages `_` ile başlayan klasörleri sunma
 
 ## Kurallar (Fizyoterapist Hasan Acı)
 
-- 8 Aralık 2026'dan itibaren: yayındaki yazılarla aynı yapıda ve aşağıdaki kurallara uygun yazılar
-  Hasan Bey'in ayrıca onayı beklenmeden yayınlanabilir. Yapıdan ya da kurallardan sapan bir yazı
-  (yeni bölüm türü, farklı içerik türü, emin olunamayan tıbbi bilgi) onay için bekletilir.
-  Yazılar Claude Doc'ta da tutulur: https://claude.ai/artifact/R8ybhirFePsQ5YqCxpBY33
-- Onaya bekletilen taslak bu depoya konmaz (depo herkese açık).
+- Hiçbir yeni yazı Hasan Bey'in açık onayı olmadan yayınlanmaz. Taslaklar Claude Doc'ta tutulur:
+  https://claude.ai/artifact/R8ybhirFePsQ5YqCxpBY33 ("Blog taslakları (onay bekliyor)").
+- Onaylanmamış taslak bu depoya konmaz (depo herkese açık).
 - Evde fizyoterapi / ev ziyareti hizmeti ve hizmet bölgesi yazılmaz (evde yapılacak egzersiz programı serbest).
 - Unvan her yerde "Fizyoterapist". "Fizik tedavi uzmanı" ya da "fizik tedavi kliniği" asla yazılmaz.
 - Tanı koyulmaz; "Tanıyı hekiminiz koyar; fizyoterapi onun planına göre..." vurgusu bulunur.
 - Seans sayısı, süre, sonuç ya da iyileşme vaadi yok; ilaç, enjeksiyon, ameliyat önerisi yok; hasta yorumu yok.
 - Her yazıda "Ne zaman vakit kaybetmeden hekime başvurmalı?" bölümü olur.
 
-## Yazıyı yayınlama
+## Onaylanan yazıyı yayınlama
 
 1. Depoyu klonlayın: `git clone https://github.com/fizyoedessa/fizyoedessa.github.io`
-2. Yazının metnini (Doc'taki son hâliyle) `_yazilar/<adres>.md` olarak kaydedin. Biçim:
+2. Onaylanan metni (Doc'taki son hâliyle) `_yazilar/<adres>.md` olarak kaydedin. Biçim:
 
    ```
    ---
