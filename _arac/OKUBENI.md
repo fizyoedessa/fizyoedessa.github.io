@@ -38,6 +38,9 @@ Bu klasör sitede yayınlanmaz (GitHub Pages `_` ile başlayan klasörleri sunma
    - `blog/<adres>/index.html` → .../upload/main/blog/<adres>
    - `_yazilar/<adres>.md` → .../upload/main/_yazilar
 5. Birkaç dakika sonra https://hasanaci.com/blog/<adres>/ adresini kontrol edin.
+6. Bing'e (dolayısıyla ChatGPT/Copilot aramalarına) hemen bildirmek için tarayıcıda şu adresi açın (IndexNow):
+   `https://www.bing.com/indexnow?url=https://hasanaci.com/blog/<adres>/&key=ae59eb78d27ebe53fd593867cf752b86`
+   (anahtar dosyası sitenin kökünde: /ae59eb78d27ebe53fd593867cf752b86.txt — silmeyin)
 
 ## Ana sayfa
 
