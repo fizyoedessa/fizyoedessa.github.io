@@ -24,8 +24,12 @@ const rim=new THREE.DirectionalLight(0x7fd1b9,1.8);rim.position.set(-1400,600,-1
 const pivot=new THREE.Group();scene.add(pivot);
 const AMBER=new THREE.Color(0xf2a541);
 const mats={},muscleMeshes=[],pickable=[];let brainMesh=null;
+let D0=4000,zoom=1,zt=1;const F=new THREE.Vector3(),Ft=new THREE.Vector3();
+const placeCam=()=>{cam.position.set(F.x,F.y+40/zoom,F.z+D0/zoom);cam.lookAt(F)};
+const zclamp=z=>Math.max(1,Math.min(3.2,z));
+const setZoom=z=>{zt=zclamp(z);if(zt>1.02)manualUntil=Math.max(manualUntil,performance.now()+12000);zoomUI()};
 const fit=()=>{const w=stage.clientWidth,h=stage.clientHeight;if(!w||!h)return;renderer.setSize(w,h,false);cam.aspect=w/h;
- const half=Math.max(860,(350/cam.aspect));const d=half/Math.tan(THREE.MathUtils.degToRad(cam.fov/2))*1.04;cam.position.set(0,40,d);cam.lookAt(0,0,0);cam.updateProjectionMatrix()};
+ const half=Math.max(860,(350/cam.aspect));const d=half/Math.tan(THREE.MathUtils.degToRad(cam.fov/2))*1.04;D0=d;placeCam();cam.updateProjectionMatrix()};
 const ro=new ResizeObserver(fit);ro.observe(stage);
 
 const apply=()=>{const whole=cur>=0&&!R[cur].g.length,neuro=cur>=0&&R[cur].k==='neuro';for(const k in mats){const u=mats[k].userData,on=cur>=0&&R[cur].g.includes(k);u.t=on?1:0;
@@ -74,10 +78,17 @@ const tap=(x,y)=>{const rc=stage.getBoundingClientRect();ndc.set((x-rc.left)/rc.
  if(!hit){if(open)closeBranch();return}
  const pt=pivot.worldToLocal(hit.point.clone()),nm=hit.object.userData.nm,i=regionOf(nm,pt);
  if(i>=0)openBranch(i);else if(open)closeBranch()};
-let yaw=0,drag=null,userYaw=0;
-stage.addEventListener('pointerdown',e=>{if(e.target.closest('.bbox'))return;drag={x:e.clientX,y:e.clientY,y0:userYaw,moved:false};if(!open)manualUntil=performance.now()+12000});
-addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-drag.x;if(Math.abs(dx)>6||Math.abs(e.clientY-drag.y)>6)drag.moved=true;if(drag.moved)userYaw=drag.y0+dx*.008});
-addEventListener('pointerup',e=>{if(drag&&!drag.moved)tap(e.clientX,e.clientY);drag=null});
+let yaw=0,drag=null,userYaw=0;const pts=new Map();let pinch=null;
+const zb=$('zoom');const zoomUI=()=>{if(!zb)return;zb.querySelector('[data-z="in"]').disabled=zt>=3.19;zb.querySelector('[data-z="out"]').disabled=zt<=1.01;zb.querySelector('[data-z="0"]').disabled=zt<=1.01&&Math.abs(userYaw)<.01};
+if(zb){zb.addEventListener('pointerdown',e=>e.stopPropagation());zb.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const z=b.dataset.z;if(z==='in')setZoom(zt*1.45);else if(z==='out')setZoom(zt/1.45);else{userYaw=0;setZoom(1)}})}
+stage.addEventListener('wheel',e=>{if(!e.ctrlKey)return;e.preventDefault();setZoom(zt*Math.exp(-e.deltaY*.01))},{passive:false});
+const pdist=()=>{const [a,b]=[...pts.values()];return Math.hypot(a.x-b.x,a.y-b.y)||1};
+stage.addEventListener('pointerdown',e=>{if(e.target.closest('.bbox,.zoom'))return;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});if(pts.size===2){drag=null;pinch={d:pdist(),z:zt}}});
+addEventListener('pointermove',e=>{if(!pts.has(e.pointerId))return;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});if(pinch&&pts.size===2)setZoom(pinch.z*pdist()/pinch.d)});
+const pend=e=>{pts.delete(e.pointerId);if(pts.size<2)pinch=null};addEventListener('pointerup',pend);addEventListener('pointercancel',pend);
+stage.addEventListener('pointerdown',e=>{if(e.target.closest('.bbox,.zoom')||pts.size>1)return;drag={x:e.clientX,y:e.clientY,y0:userYaw,moved:false};if(!open)manualUntil=performance.now()+12000});
+addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-drag.x;if(Math.abs(dx)>6||Math.abs(e.clientY-drag.y)>6)drag.moved=true;if(drag.moved){userYaw=drag.y0+dx*.008;zoomUI()}});
+addEventListener('pointerup',e=>{if(drag&&!drag.moved&&!pinch)tap(e.clientX,e.clientY);drag=null});
 addEventListener('pointercancel',()=>drag=null);
 
 const loader=new GLTFLoader();loader.setMeshoptDecoder(MeshoptDecoder);
@@ -101,7 +112,7 @@ const onLoad=g=>{
  const holder=new THREE.Group();holder.rotation.x=-Math.PI/2;holder.add(g.scene);
  holder.updateMatrixWorld(true);
  const b2=new THREE.Box3().setFromObject(holder),c2=b2.getCenter(new THREE.Vector3());holder.position.sub(c2);
- pivot.add(holder);window.REG.has3d=true;stage.classList.add('ready');load.remove();modes.hidden=false;fit();setMode(mode);select(0,false);
+ pivot.add(holder);window.REG.has3d=true;stage.classList.add('ready');load.remove();modes.hidden=false;if(zb)zb.hidden=false;zoomUI();fit();setMode(mode);select(0,false);
 };
 const get=async url=>{const r=await fetch(url);if(!r.ok)throw new Error(r.status);const rd=r.body.getReader(),parts=[];let n=0;
  for(;;){const {done,value}=await rd.read();if(done)break;parts.push(value);n+=value.length;onProg({loaded:n})}
@@ -124,7 +135,7 @@ const layoutBranch=(mx,my,nolines)=>{const W=stage.clientWidth,H=stage.clientHei
 const v=new THREE.Vector3();let last=performance.now(),cycleAt=last+5600;
 const tick=now=>{
  const dt=Math.min(.05,(now-last)/1000);last=now;const k1=reduce?1:Math.min(1,dt*4);
- if(!open&&cur>=0&&!reduce&&now>manualUntil&&now>cycleAt){let n=cur;do{n=(n+1)%R.length}while(!R[n].a);select(n,false);cycleAt=now+5600}
+ if(!open&&cur>=0&&!reduce&&zt<1.02&&now>manualUntil&&now>cycleAt){let n=cur;do{n=(n+1)%R.length}while(!R[n].a);select(n,false);cycleAt=now+5600}
  if(now<=manualUntil)cycleAt=Math.max(cycleAt,Math.min(manualUntil,now+1e7));
  const target=(cur>=0?R[cur].y:0)+(reduce||open?0:Math.sin(now/2600)*.12)+userYaw;
  yaw+=(target-yaw)*(reduce?1:Math.min(1,dt*2.2));pivot.rotation.y=yaw;
@@ -138,6 +149,9 @@ const tick=now=>{
   const behind=v.z>1,mx=(v.x+1)/2*stage.clientWidth,my=(1-v.y)/2*stage.clientHeight;
   mk.style.transform=`translate(${mx}px,${my}px)`;mk.classList.toggle('on',!behind);
   if(open)layoutBranch(mx,my)}
+ zoom+=(zt-zoom)*(reduce?1:Math.min(1,dt*6));const f=Math.min(1,Math.max(0,(zoom-1)/.6));
+ if(cur>=0&&R[cur].a&&pivot.children.length){Ft.set(R[cur].a[0],R[cur].a[1],R[cur].a[2]);pivot.localToWorld(Ft);Ft.multiplyScalar(f)}else Ft.set(0,0,0);
+ F.lerp(Ft,reduce?1:Math.min(1,dt*5));placeCam();
  renderer.render(scene,cam);requestAnimationFrame(tick)};
 requestAnimationFrame(tick);
 }

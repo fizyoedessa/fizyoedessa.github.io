@@ -1,6 +1,6 @@
 # Fizyoterapist Hasan Acı
 
-> Çekmeköy (İstanbul) merkezli birebir fizyoterapi hizmeti. Seanslar randevuyla yapılır; evden çıkmakta zorlananlar için Çekmeköy, Ümraniye, Sancaktepe ve Ataşehir'de evde fizyoterapi verilir. Tanıyı hekim koyar; fizyoterapi hekimin planına göre uygulanır.
+> Çekmeköy (İstanbul) merkezli birebir fizyoterapi hizmeti. Seanslar randevuyla yapılır. Tanıyı hekim koyar; fizyoterapi hekimin planına göre uygulanır.
 
 ## Temel bilgiler
 
@@ -8,7 +8,7 @@
 - Adres: Çamlık Mahallesi, Efes Sokak No: 33-35, Kat 1, Daire 2, Çekmeköy / İstanbul
 - Telefon ve WhatsApp: +90 532 704 37 96
 - Çalışma saatleri: Pazartesi–Cumartesi 09:00–21:00, Pazar kapalı
-- Hizmetler: manuel terapi, kinezyolojik bantlama, kişiye özel egzersiz programı, duruş ve hareket değerlendirmesi, evde fizyoterapi
+- Hizmetler: manuel terapi, kinezyolojik bantlama, kişiye özel egzersiz programı, duruş ve hareket değerlendirmesi
 - Seans sayısı ve planı kişiye özeldir; önceden standart bir sayı verilmez.
 
 ## Sayfalar
