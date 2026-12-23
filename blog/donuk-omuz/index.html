@@ -8,18 +8,8 @@
     ad_storage: 'denied',
     ad_user_data: 'denied',
     ad_personalization: 'denied',
-    analytics_storage: 'denied',
-    wait_for_update: 500
+    analytics_storage: 'denied'
   });
-  try {
-    var c = localStorage.getItem('cerez_onayi');
-    if (c === 'kabul') {
-      gtag('consent', 'update', {
-        ad_storage: 'granted', ad_user_data: 'granted',
-        ad_personalization: 'denied', analytics_storage: 'granted'
-      });
-    }
-  } catch (e) {}
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-67CP59Y13E"></script>
 <script>
@@ -41,7 +31,7 @@
 <meta name="theme-color" content="#0C1716">
 <meta name="author" content="Hasan Acı, Fizyoterapist">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Donuk omuz nedir, fizyoterapide neler yapılır?", "description": "Donuk omuz nedir, hangi dönemlerden geçer, günlük hayatı nasıl etkiler?", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "inLanguage": "tr-TR", "mainEntityOfPage": "https://hasanaci.com/blog/donuk-omuz/", "image": "https://hasanaci.com/og.png", "citation": ["https://www.nhs.uk/conditions/frozen-shoulder/", "https://www.bess.ac.uk/frozen-shoulder/"], "author": {"@type": "Person", "name": "Hasan Acı", "jobTitle": "Fizyoterapist", "url": "https://hasanaci.com/", "@id": "https://hasanaci.com/#hasan-aci"}, "publisher": {"@type": "Physiotherapy", "name": "Fizyoterapist Hasan Acı", "url": "https://hasanaci.com/", "@id": "https://hasanaci.com/#isletme"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Ana sayfa", "item": "https://hasanaci.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://hasanaci.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Donuk omuz nedir, fizyoterapide neler yapılır?", "item": "https://hasanaci.com/blog/donuk-omuz/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Donuk omuz nedir, fizyoterapide neler yapılır?", "description": "Donuk omuz nedir, hangi dönemlerden geçer, günlük hayatı nasıl etkiler?", "datePublished": "2026-12-07", "dateModified": "2026-12-22", "inLanguage": "tr-TR", "mainEntityOfPage": "https://hasanaci.com/blog/donuk-omuz/", "image": "https://hasanaci.com/og.png", "citation": ["https://www.orthoinfo.org/diseases--conditions/frozen-shoulder/", "https://www.mayoclinic.org/diseases-conditions/frozen-shoulder/symptoms-causes/syc-20372684", "https://www.nhs.uk/conditions/frozen-shoulder/", "https://www.bess.ac.uk/frozen-shoulder/"], "author": {"@type": "Person", "name": "Hasan Acı", "jobTitle": "Fizyoterapist", "url": "https://hasanaci.com/", "@id": "https://hasanaci.com/#hasan-aci"}, "publisher": {"@type": "Physiotherapy", "name": "Fizyoterapist Hasan Acı", "url": "https://hasanaci.com/", "@id": "https://hasanaci.com/#isletme"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Ana sayfa", "item": "https://hasanaci.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://hasanaci.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Donuk omuz nedir, fizyoterapide neler yapılır?", "item": "https://hasanaci.com/blog/donuk-omuz/"}]}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
@@ -126,38 +116,76 @@ nav .links::-webkit-scrollbar{display:none}nav .links a{flex:none;white-space:no
 <p class="crumb"><a href="/">Ana sayfa</a> › <a href="/blog/">Blog</a></p>
 <h1>Donuk omuz nedir, fizyoterapide neler yapılır?</h1>
 <p class="meta">Fizyoterapist Hasan Acı · 7 Aralık 2026</p>
-<div class="gov"><p>Donuk omuz, omuz ekleminin kapsülünün kalınlaşıp gerginleşmesiyle omuz hareketlerinin hem ağrılı hem de belirgin biçimde kısıtlı hale gelmesidir. Tıbbi adı adeziv kapsülittir. Tanıyı hekiminiz koyar; fizyoterapi, hekiminizin planına göre omuz hareketini ve günlük işlerde kolu kullanmayı desteklemeye odaklanır.</p>
+<div class="gov"><p>Donuk omuz, omuz eklemini saran kapsülün kalınlaşıp gerginleşmesiyle omzun hem ağrılı hem de belirgin biçimde kısıtlı hale gelmesidir [1][2]. Tıbbi adı adeziv kapsülittir [1]. Tanıyı hekiminiz koyar; fizyoterapi, hekiminizin planına göre omuz hareketini ve günlük işlerde kolu kullanmayı desteklemeye odaklanır.</p>
+<h2>Omuz kapsülü nedir?</h2>
+<p>Omuz, üst kol kemiğinin başı ile kürek kemiğindeki sığ bir yuvanın oluşturduğu bir top ve yuva eklemidir [1]. Eklemin çevresini omuz kapsülü denen sağlam bir bağ dokusu sarar; eklem içindeki sıvı ise hareketin kolay olmasını sağlar [1]. Donuk omuzda bu kapsül kalınlaşır, sertleşir ve gerginleşir; kapsülde yapışıklık denen kalın doku bantları oluşur ve eklem sıvısı çoğu zaman azalır [1]. Bu nedenle omuz her yöne hareket etmekte zorlanır.</p>
 <h2>Hangi şikâyetlerle görülür?</h2>
+<p>Donuk omzun iki temel belirtisi ağrı ve hareket kısıtlılığıdır [2][3]:</p>
 <ul>
-<li>Kolu yukarı kaldırırken, yana açarken ya da arkaya götürürken zorlanma</li>
-<li>Saç tarama, giyinme, arka cebe uzanma gibi işlerde güçlük</li>
-<li>Özellikle gece, o omuz üzerine yatınca artan ağrı</li>
-<li>Kolu başkası kaldırdığında da hareketin kısıtlı kalması</li>
+<li>Genellikle omzun dış kısmında, bazen üst kolda hissedilen, künt ve sızlayıcı ağrı [1]</li>
+<li>Kolu hareket ettirince artan ağrı; ağrı çoğu zaman hastalığın başında daha belirgindir [1]</li>
+<li>Bazı kişilerde geceleri artan ve uykuyu bölen ağrı [2][3]</li>
+<li>Kolu yukarı kaldırmakta, yana açmakta ya da arkaya götürmekte zorlanma; saç tarama, giyinme ya da arka cebe uzanma gibi işlerde güçlük</li>
+<li>Kolu başka biri kaldırmaya çalıştığında da hareketin kısıtlı kalması; bu, hekimin muayenede baktığı önemli bir bulgudur [1]</li>
 </ul>
 <h2>Hangi dönemlerden geçer?</h2>
-<p>Donuk omuz genellikle yavaş ilerler ve sıklıkla üç dönemde anlatılır: ağrının ön planda olduğu bir başlangıç dönemi, hareket kısıtlılığının belirginleştiği donma dönemi ve hareketin yavaş yavaş geri geldiği çözülme dönemi. Bu süreç kişiden kişiye çok farklı uzunlukta olabilir.</p>
-<h2>Kimlerde daha sık görülür?</h2>
-<p>40 yaş üzerinde, kadınlarda, şeker hastalığı ya da tiroit sorunu olanlarda ve bir yaralanma ya da ameliyat sonrası kolunu uzun süre hareketsiz tutan kişilerde daha sık görüldüğü bilinir.</p>
+<p>Donuk omuz genellikle yavaş başlar, bir süre kötüleşir ve sonra yavaş yavaş düzelir [2]. Sıklıkla üç dönemde anlatılır [1][2]:</p>
+<ul>
+<li><strong>Donma dönemi:</strong> Ağrı giderek artar ve omuz hareket kaybetmeye başlar. Bu dönemde omzun hemen her hareketi ağrıya yol açabilir [2].</li>
+<li><strong>Donuk dönem:</strong> Ağrı azalabilir; ancak omuz daha da sertleşir, kolu kullanmak zorlaşır ve günlük işler güçleşir [1][2].</li>
+<li><strong>Çözülme dönemi:</strong> Omuz hareketleri yavaş yavaş geri gelmeye başlar; hareket ve güç zamanla normale ya da normale yakın düzeye dönebilir [1][2].</li>
+</ul>
+<p>Dönemlerin sınırları her zaman keskin değildir ve her kişi bu dönemleri aynı biçimde yaşamaz. Hangi dönemde olduğunuz, fizyoterapi programının nasıl kurulacağını da belirler.</p>
+<p>Bu sürecin toplam uzunluğu kişiden kişiye çok değişir; aylar, bazen yıllar sürebilir [3][4]. Donuk omuz yaşayan kişilerin çoğunda şikâyetlerin zamanla azaldığı bildirilir [4]. Şeker hastalarında sertlik daha belirgin olabilir ve daha uzun sürebilir [1].</p>
+<h2>Neden olur ve kimlerde daha sık görülür?</h2>
+<p>Donuk omzun neden ortaya çıktığı tam olarak bilinmemektedir [1][2]. Hangi kolun kullanıldığı ya da meslekle açık bir ilişkisi gösterilmemiştir [1]. Daha sık görüldüğü durumlar şunlardır:</p>
+<ul>
+<li>40–60 yaş arasında olmak ve kadın olmak [1][2]</li>
+<li>Şeker hastalığı [1][2][3]</li>
+<li>Tiroit bezinin az ya da fazla çalışması [1][2]</li>
+<li>Kalp-damar hastalıkları ve Parkinson hastalığı [1][2]</li>
+<li>Bir ameliyat, kırık, rotator manşet yaralanması ya da inme sonrasında kolun uzun süre hareketsiz kalması [1][2][3]</li>
+</ul>
+<h2>Hekim nasıl değerlendirir?</h2>
+<p>Hekiminiz omzunuzu her yöne hareket ettirerek kısıtlılığa ve ağrıya bakar [1]. Kolunuzu sizin kendi başınıza hareket ettirebildiğiniz açıklık ile başkasının hareket ettirebildiği açıklığı karşılaştırır; donuk omuzda ikisi de kısıtlıdır [1]. Kireçlenme gibi başka nedenleri ayırt etmek için röntgen, gerekirse ultrason ya da MR isteyebilir; ancak bunlar tanı için her zaman gerekli değildir [1].</p>
 <h2>Fizyoterapide neler yapılır?</h2>
-<p>Program kişiye özeldir ve hekiminizin planına göre hazırlanır; içinde bulunulan döneme göre yaklaşım değişir:</p>
+<p>Program kişiye özeldir ve hekiminizin planına göre hazırlanır; içinde bulunulan döneme göre yaklaşım değişir. Omuz esnekliğine odaklanan fizyoterapi, donuk omuzda öncelikli önerilen yaklaşımdır [1]. Amaç ağrıyı kontrol altında tutmak, omuz hareketini ve gücünü yeniden kazanmayı desteklemektir [1].</p>
+<p>İlk görüşmede şikâyetlerinizin ne zamandır sürdüğü, geceleri uykunuzu etkileyip etkilemediği ve hangi günlük işlerde zorlandığınız konuşulur. Seanslarda genellikle şunlara odaklanılır:</p>
 <ul>
 <li><strong>Değerlendirme:</strong> Omzun hangi yönlerde ne kadar kısıtlı olduğu ve günlük hayatı nasıl etkilediği incelenir.</li>
 <li><strong>Manuel terapi:</strong> Omuz eklemi ve çevre dokulara yönelik elle uygulanan teknikler.</li>
-<li><strong>Egzersiz:</strong> Ağrıyı artırmadan hareket açıklığını korumaya ve geri kazanmaya yönelik, döneme uygun egzersizler.</li>
-<li><strong>Ev programı:</strong> Gün içinde düzenli tekrar etmeniz için yazılı egzersiz programı.</li>
+<li><strong>Egzersiz:</strong> Germe ve hareket açıklığını korumaya yönelik egzersizler; gerektiğinde öncesinde sıcak uygulama yapılabilir [1]. Germe hareketlerinde pozisyon genellikle birkaç saniye tutulur; tekrar ve set sayısı size özel belirlenir [1].</li>
+<li><strong>Güçlendirme ve duruş:</strong> Omuz çevresindeki kasları güçlendiren egzersizler ve duruş önerileri [3].</li>
+<li><strong>Kinezyolojik bantlama:</strong> Gerektiğinde destekleyici olarak uygulanabilir.</li>
+<li><strong>Ev programı:</strong> Gün içinde düzenli tekrar etmeniz için yazılı egzersiz programı [1].</li>
 </ul>
+<p>Şeker hastalığınız varsa kan şekerinizin hekiminizin önerdiği şekilde kontrol altında tutulması da süreci destekleyebilir [1].</p>
+<h2>Tekrarlar mı?</h2>
+<p>Donuk omzun aynı omuzda tekrarlaması sık değildir; ancak özellikle şeker hastalığı gibi katkıda bulunan bir etken devam ediyorsa tekrarlayabilir [1]. Bu nedenle altta yatan hastalıkların hekiminizin önerdiği şekilde takip edilmesi önemlidir.</p>
 <h2>Günlük hayatta nelere dikkat edilebilir?</h2>
 <ul>
-<li>Ağrı var diye kolu tamamen hareketsiz bırakmamaya çalışın; hekiminizin ve fizyoterapistinizin önerdiği hareketleri düzenli yapın.</li>
-<li>Zorlayıcı, ani ve ağır hareketlerden kaçının.</li>
-<li>Gece rahat etmek için o kolun altına yastık koymak bazı kişilere iyi gelir.</li>
+<li>Ağrı var diye kolunuzu tamamen hareketsiz bırakmamaya çalışın; omzunuzu hareket ettirmeye devam edin [3].</li>
+<li>Hekiminizin ya da fizyoterapistinizin verdiği egzersizleri düzenli yapın [3].</li>
+<li>Kendi kendinize zorlayıcı egzersizler uydurmayın; örneğin spor salonu aletleriyle yapılan ağır çalışmalar ağrıyı artırabilir [3].</li>
+<li>Sıcak uygulama bazı kişilere iyi gelir; sıcak su torbasını bir havluya sararak bir seferde en fazla 20 dakika kullanın [3].</li>
+<li>Gece rahat etmek için ağrılı kolun altına bir yastık koymak bazı kişilere iyi gelir.</li>
+<li>Giyinirken önce ağrılı kolu, soyunurken önce sağlam kolu çıkarmak işinizi kolaylaştırabilir; önden açılan giysiler tercih edebilirsiniz.</li>
+<li>Sık kullandığınız eşyaları omuz hizasının altında, kolayca uzanabileceğiniz yerlere koyun.</li>
+<li>Bir yaralanma ya da ameliyat sonrasında kolunuz hareketsiz kalacaksa, omzunuzu ne zaman ve nasıl hareket ettirebileceğinizi hekiminize sorun [2].</li>
+<li>Şeker hastalığınız varsa düzenli kontrollerinizi aksatmayın [3].</li>
 </ul>
 <h2>Ne zaman vakit kaybetmeden hekime başvurmalı?</h2>
-<p>Bir düşme ya da kaza sonrası kolu hiç kaldıramıyorsanız, omuzda şekil bozukluğu, ani şişlik, kızarıklık ya da ateş varsa veya göğüs ağrısı ve nefes darlığıyla birlikte sol omza yayılan ağrı varsa beklemeden hekiminize ya da acil servise başvurun.</p></div>
+<p>Bir düşme ya da kaza sonrası kolunuzu hiç kaldıramıyorsanız, omuzda şekil bozukluğu, ani şişlik, kızarıklık ya da ateş varsa beklemeden hekiminize ya da acil servise başvurun. Göğüs ağrısı, nefes darlığı ya da terlemeyle birlikte omza veya kola yayılan ağrı kalp kaynaklı olabilir; bu durumda beklemeden 112’yi arayın.</p>
+<p>Şunlar varsa da hekiminize başvurun:</p>
+<ul>
+<li>Geçmeyen omuz ağrısı ve sertlik [3]</li>
+<li>Kolunuzu ve omzunuzu hareket ettirmenizi zorlaştıracak kadar şiddetli ağrı [3]</li>
+<li>Egzersizlere rağmen birkaç hafta içinde ilerleme olmaması ya da ağrının artması [4]</li>
+</ul></div>
 <p class="not">Bu yazı genel bilgilendirme amaçlıdır; tanı ve tedavi yerine geçmez.</p>
-<section class="kay"><h2>Kaynaklar</h2><ol><li><a href="https://www.nhs.uk/conditions/frozen-shoulder/" rel="noopener" target="_blank">NHS: Frozen shoulder</a></li><li><a href="https://www.bess.ac.uk/frozen-shoulder/" rel="noopener" target="_blank">British Elbow &amp; Shoulder Society (BESS): Frozen shoulder</a></li></ol></section>
+<section class="kay"><h2>Kaynaklar</h2><ol><li><a href="https://www.orthoinfo.org/diseases--conditions/frozen-shoulder/" rel="noopener" target="_blank">AAOS OrthoInfo — Frozen Shoulder</a></li><li><a href="https://www.mayoclinic.org/diseases-conditions/frozen-shoulder/symptoms-causes/syc-20372684" rel="noopener" target="_blank">Mayo Clinic — Frozen shoulder: Symptoms and causes</a></li><li><a href="https://www.nhs.uk/conditions/frozen-shoulder/" rel="noopener" target="_blank">NHS — Frozen shoulder</a></li><li><a href="https://www.bess.ac.uk/frozen-shoulder/" rel="noopener" target="_blank">British Elbow &amp; Shoulder Society (BESS) — Frozen shoulder</a></li></ol></section>
 </article>
-<section class="ilgili"><h2>Diğer yazılar</h2><div class="liste"><a class="kart" href="/blog/meniskus/"><h3>Menisküs yırtığı nedir, fizyoterapide neler yapılır?</h3></a><a class="kart" href="/blog/boyun-duzlesmesi/"><h3>Boyun düzleşmesi nedir, fizyoterapide neler yapılır?</h3></a><a class="kart" href="/blog/bel-fitigi/"><h3>Bel fıtığı nedir, fizyoterapide neler yapılır?</h3></a></div></section></main>
+<section class="ilgili"><h2>Diğer yazılar</h2><div class="liste"><a class="kart" href="/blog/siyatik-agrisi/"><h3>Siyatik ağrısı nedir, fizyoterapide neler yapılır?</h3></a><a class="kart" href="/blog/boyun-fitigi/"><h3>Boyun fıtığı nedir, fizyoterapide neler yapılır?</h3></a><a class="kart" href="/blog/bel-duzlesmesi/"><h3>Bel düzleşmesi nedir, fizyoterapide neler yapılır?</h3></a></div></section></main>
 <footer class="band dark"><div class="wrap"><div>
 <p><b>Fizyoterapist Hasan Acı</b> · Çamlık Mah. Efes Sk. No: 33-35 K:1 D:2, Çekmeköy / İstanbul · 0532 704 37 96</p>
 <p class="soft">Bu sitedeki bilgiler genel bilgilendirme amaçlıdır; tanı ve tedavi yerine geçmez. Şikâyetiniz varsa bir sağlık profesyoneline danışın. <a href="/#kvkk">KVKK aydınlatma metni</a></p>
@@ -215,29 +243,12 @@ as.forEach(a=>{const r=a.getAttribute('href')||'';if(r==='/blog/'&&location.path
  const id=r.startsWith('#')?r.slice(1):(home&&r.startsWith('/#')?r.slice(2):'');const el=id&&document.getElementById(id);if(el)map.set(el,a)});
 if(map.size&&'IntersectionObserver'in window){const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){as.forEach(x=>x.classList.remove('on'));map.get(e.target).classList.add('on')}})},{rootMargin:'-35% 0px -60% 0px'});map.forEach((a,el)=>io.observe(el))}
 })();</script>
-<style>@media(min-width:1000px){#cerez{left:248px!important}}</style>
-<div id="cerez" role="dialog" aria-live="polite" aria-label="Çerez tercihi" hidden
-  style="position:fixed;left:12px;right:12px;bottom:84px;z-index:9999;max-width:560px;margin:0 auto;background:#0C1716;color:#E9E4D8;border:1px solid #2a3f39;border-radius:16px;padding:16px 18px;font:15px/1.5 Inter,system-ui,sans-serif;box-shadow:0 12px 40px #0008">
-  <p style="margin:0 0 12px">Sitenin nasıl kullanıldığını ölçmek için, onayınız olursa Google Analytics ve Google Ads çerezleri kullanılır. <a href="/#kvkk" style="color:#7FD1B9">Ayrıntılar</a></p>
-  <div style="display:flex;gap:8px;flex-wrap:wrap">
-    <button type="button" id="cerez-kabul" style="min-height:44px;padding:8px 18px;border-radius:999px;border:0;background:#F2A541;color:#1b1408;font:600 15px Inter,system-ui,sans-serif;cursor:pointer">Kabul et</button>
-    <button type="button" id="cerez-red" style="min-height:44px;padding:8px 18px;border-radius:999px;border:1.5px solid #3c4f4a;background:none;color:#E9E4D8;font:600 15px Inter,system-ui,sans-serif;cursor:pointer">Reddet</button>
-  </div>
-</div>
 <script>
 {
-  const kutu = document.getElementById('cerez');
-  let secim = null;
-  try { secim = localStorage.getItem('cerez_onayi'); } catch (e) {}
-  if (!secim) kutu.hidden = false;
-  const kaydet = deger => { try { localStorage.setItem('cerez_onayi', deger); } catch (e) {} kutu.hidden = true; };
-  document.getElementById('cerez-kabul').addEventListener('click', () => {
-    gtag('consent', 'update', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'denied', analytics_storage: 'granted' });
-    kaydet('kabul');
-  });
-  document.getElementById('cerez-red').addEventListener('click', () => kaydet('red'));
+  // Çerez kutusu kaldırıldı (22.12.2026): analiz ve reklam çerezi kullanılmaz, eski onay kaydı silinir
+  try { localStorage.removeItem('cerez_onayi'); } catch (e) {}
 
-  // Telefon ve WhatsApp tıklamalarını ölç (onay yoksa Google çerezsiz, anonim sinyal olarak işler)
+  // Telefon ve WhatsApp tıklamalarını ölç (çerez yazılmaz; Google çerezsiz sinyal olarak işler)
   document.addEventListener('click', e => {
     const a = e.target.closest && e.target.closest('a[href]');
     if (!a) return;
