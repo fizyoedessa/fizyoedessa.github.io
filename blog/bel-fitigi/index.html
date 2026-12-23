@@ -8,18 +8,8 @@
     ad_storage: 'denied',
     ad_user_data: 'denied',
     ad_personalization: 'denied',
-    analytics_storage: 'denied',
-    wait_for_update: 500
+    analytics_storage: 'denied'
   });
-  try {
-    var c = localStorage.getItem('cerez_onayi');
-    if (c === 'kabul') {
-      gtag('consent', 'update', {
-        ad_storage: 'granted', ad_user_data: 'granted',
-        ad_personalization: 'denied', analytics_storage: 'granted'
-      });
-    }
-  } catch (e) {}
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-67CP59Y13E"></script>
 <script>
@@ -41,7 +31,7 @@
 <meta name="theme-color" content="#0C1716">
 <meta name="author" content="Hasan Acı, Fizyoterapist">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Bel fıtığı nedir, fizyoterapide neler yapılır?", "description": "Bel fıtığı nedir, hangi şikâyetlerle kendini gösterir, ne zaman hemen hekime gidilmeli?", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "inLanguage": "tr-TR", "mainEntityOfPage": "https://hasanaci.com/blog/bel-fitigi/", "image": "https://hasanaci.com/og.png", "citation": ["https://www.nhs.uk/conditions/slipped-disc/", "https://www.mayoclinic.org/diseases-conditions/herniated-disk/symptoms-causes/syc-20354095"], "author": {"@type": "Person", "name": "Hasan Acı", "jobTitle": "Fizyoterapist", "url": "https://hasanaci.com/", "@id": "https://hasanaci.com/#hasan-aci"}, "publisher": {"@type": "Physiotherapy", "name": "Fizyoterapist Hasan Acı", "url": "https://hasanaci.com/", "@id": "https://hasanaci.com/#isletme"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Ana sayfa", "item": "https://hasanaci.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://hasanaci.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Bel fıtığı nedir, fizyoterapide neler yapılır?", "item": "https://hasanaci.com/blog/bel-fitigi/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Bel fıtığı nedir, fizyoterapide neler yapılır?", "description": "Bel fıtığı nedir, hangi şikâyetlerle kendini gösterir, ne zaman hemen hekime gidilmeli?", "datePublished": "2026-12-07", "dateModified": "2026-12-22", "inLanguage": "tr-TR", "mainEntityOfPage": "https://hasanaci.com/blog/bel-fitigi/", "image": "https://hasanaci.com/og.png", "citation": ["https://www.orthoinfo.org/diseases--conditions/herniated-disk-in-the-lower-back/", "https://www.mayoclinic.org/diseases-conditions/herniated-disk/symptoms-causes/syc-20354095", "https://www.nhs.uk/conditions/slipped-disc/", "https://www.nice.org.uk/guidance/ng59"], "author": {"@type": "Person", "name": "Hasan Acı", "jobTitle": "Fizyoterapist", "url": "https://hasanaci.com/", "@id": "https://hasanaci.com/#hasan-aci"}, "publisher": {"@type": "Physiotherapy", "name": "Fizyoterapist Hasan Acı", "url": "https://hasanaci.com/", "@id": "https://hasanaci.com/#isletme"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Ana sayfa", "item": "https://hasanaci.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://hasanaci.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Bel fıtığı nedir, fizyoterapide neler yapılır?", "item": "https://hasanaci.com/blog/bel-fitigi/"}]}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
@@ -126,38 +116,87 @@ nav .links::-webkit-scrollbar{display:none}nav .links a{flex:none;white-space:no
 <p class="crumb"><a href="/">Ana sayfa</a> › <a href="/blog/">Blog</a></p>
 <h1>Bel fıtığı nedir, fizyoterapide neler yapılır?</h1>
 <p class="meta">Fizyoterapist Hasan Acı · 7 Aralık 2026</p>
-<div class="gov"><p>Bel fıtığı, bel omurlarının arasındaki diskin iç kısmının dışarı doğru taşması ve bazen çevredeki sinire baskı yapmasıdır. Tanı, muayene ve gerekirse MR ile hekiminiz tarafından konur. Fizyoterapi, hekiminizin planına göre ağrıyla başa çıkmayı, güvenli hareket etmeyi ve gövde kaslarının dayanıklılığını desteklemeye odaklanır.</p>
+<div class="gov"><p>Bel fıtığı, bel omurlarının arasındaki disklerden birinin yumuşak iç kısmının, dıştaki daha sağlam halkada oluşan bir yırtıktan dışarı taşmasıdır [1][2]. Taşan disk çevredeki sinire baskı yaptığında ağrı belden kalçaya ve bacağa yayılabilir; bu ağrıya siyatik ağrısı denir [1]. Tanıyı hekiminiz koyar; fizyoterapi, hekiminizin planına göre ağrıyla başa çıkmayı, güvenli hareket etmeyi ve gövde kaslarının dayanıklılığını desteklemeye odaklanır.</p>
+<h2>Bel diskleri ne işe yarar?</h2>
+<p>Bel bölgesi beş omurdan oluşur [1]. Omurların arasındaki disklerin ortası jöle kıvamında yumuşak, dış halkası ise daha serttir; diskler omurlar arasında yastık görevi görür [2]. Disk yıprandığında ya da ani bir zorlanma yaşandığında iç kısım dış halkaya doğru baskı yapar; bu da bel ağrısına yol açabilir [1]. İç kısım halkayı aşıp dışarı taştığında ise yakındaki sinir köklerini tahriş edebilir ve bacağa yayılan ağrı başlayabilir [1].</p>
+<h2>Ne kadar sık görülür?</h2>
+<p>Bel ağrısı çok yaygındır; insanların yüzde 60 ile 80'inin hayatlarının bir döneminde bel ağrısı yaşadığı bildirilir [1]. Bu ağrının bir kısmının nedeni bel fıtığıdır [1]. Bel fıtığı, omurganın en sık bel bölgesinde görülür [2].</p>
+<p>Öte yandan her fıtık şikâyete yol açmaz. Bazı kişiler bel fıtığı olduğunu, başka bir nedenle çekilen bir görüntülemede öğrenir [2][3]. Bu nedenle MR raporunda yazan bir bulgu, şikâyetlerinizin tek açıklaması olmayabilir; değerlendirmeyi hekiminiz bütün olarak yapar.</p>
 <h2>Hangi şikâyetlerle görülür?</h2>
+<p>Şikâyetler fıtığın yerine ve sinire baskı yapıp yapmadığına göre değişir; çoğu zaman vücudun tek tarafını etkiler [2]. En sık duyulanlar şunlardır:</p>
 <ul>
-<li>Belde ağrı ve tutulma</li>
-<li>Kalçaya ya da bacağa yayılan ağrı (siyatik ağrısı olarak da bilinir)</li>
-<li>Bacakta uyuşma, karıncalanma</li>
-<li>Uzun oturma, öne eğilme ya da öksürme ile artan ağrı</li>
+<li>Belde ağrı; çoğu zaman ilk belirtidir ve birkaç gün içinde hafifleyebilir [1]</li>
+<li>Kalçadan bacağın arkasına doğru inen, keskin ya da yanıcı ağrı (siyatik) [1][2]</li>
+<li>Kalçada, uylukta, baldırda ve bazen ayakta hissedilen ağrı [2]</li>
+<li>Bacakta ya da ayakta uyuşma, karıncalanma [1][2]</li>
+<li>Bacakta ya da ayakta güçsüzlük; bir şeyleri kaldırmakta zorlanma ya da yürürken dengesizlik [1][2]</li>
+<li>Belin öne eğilmesinde ya da doğrulmasında zorlanma [3]</li>
 </ul>
-<p>MR'da fıtık görülen herkes ağrı yaşamaz; şikâyetlerin şiddeti ile görüntüdeki fıtığın büyüklüğü her zaman örtüşmez. Bu nedenle değerlendirmeyi hekiminiz bütün olarak yapar.</p>
 <h2>Neden olur?</h2>
-<p>Yaşla birlikte disklerde olan değişiklikler, ağır kaldırma, ani zorlanmalar, uzun süre oturmak ve hareketsizlik en sık ilişkilendirilen etkenlerdir. Çoğu zaman tek bir neden yerine birkaç etken birlikte rol oynar.</p>
-<h2>Fizyoterapide neler yapılır?</h2>
-<p>Program kişiye özeldir ve hekiminizin planına göre hazırlanır:</p>
+<p>Bel fıtığı çoğu zaman yaşla birlikte disklerin yıpranmasıyla ortaya çıkar. Yaş ilerledikçe diskler esnekliğini kaybeder ve eğilme ya da dönme gibi küçük hareketlerde bile daha kolay yırtılabilir [2]. Ağır bir yükü bacak kasları yerine bel kaslarıyla kaldırmak ya da kaldırırken gövdeyi döndürmek de fıtığa yol açabilir [1][2]. Çoğu zaman kişi fıtığın neden oluştuğunu bilmez [2].</p>
+<p>Şu etkenler bel fıtığı riskiyle ilişkilendirilir:</p>
 <ul>
-<li><strong>Değerlendirme:</strong> Ağrınızı artıran ve azaltan hareketler, oturma ve kaldırma alışkanlıklarınız incelenir.</li>
-<li><strong>Manuel terapi:</strong> Bel ve kalça çevresindeki dokulara yönelik elle uygulanan teknikler.</li>
-<li><strong>Egzersiz:</strong> Karın ve sırt kaslarını çalıştıran, beli koruyarak hareket etmeyi öğreten egzersizler.</li>
+<li>20–50 yaş arasında olmak; bu yaş grubundaki erkeklerde daha sık görülür [1]</li>
+<li>Fazla kilo; bel disklerine binen yükü artırır [1][2]</li>
+<li>Sürekli kaldırma, çekme, itme, eğilme ya da dönme gerektiren işler [1][2]</li>
+<li>Sık ve uzun süre araç kullanmak; uzun oturma ve motor titreşimi omurgaya baskı yapabilir [1][2]</li>
+<li>Hareketsiz yaşam ve düzenli egzersiz yapmamak [1][2]</li>
+<li>Sigara içmek; diske giden oksijeni azaltarak yıpranmayı hızlandırdığı düşünülür [1][2]</li>
+<li>Ailede bel fıtığı öyküsü [2]</li>
+</ul>
+<h2>Hekim nasıl değerlendirir?</h2>
+<p>Tanı çoğu zaman şikâyetleriniz ve muayene ile konur [3]. Hekiminiz bacaklarınızdaki kas gücünü, his kaybını ve refleksleri kontrol eder; sırt üstü yatarken bacağınızı kaldırarak sinirin etkilenip etkilenmediğine bakabilir [1]. İngiltere'nin ulusal rehberi, bel ağrısında görüntülemenin her hastaya rutin olarak istenmemesini önerir [4]. Görüntüleme gerekip gerekmediğine hekiminiz karar verir; şikâyetler azalmazsa MR istenebilir [1][3].</p>
+<h2>Seyri nasıldır?</h2>
+<p>Bel fıtığı çok ağrılı olabilir; ancak çoğu kişide şikâyetler zamanla azalır ve çoğu kişinin ameliyata ihtiyacı olmaz [1][2]. Bu süre kişiden kişiye değişir ve bazı kişilerde şikâyetler zaman zaman yeniden alevlenebilir [1]. Şikâyetlerinizin seyrini hekiminiz ve fizyoterapistinizle birlikte takip etmek önemlidir.</p>
+<h2>Fizyoterapide neler yapılır?</h2>
+<p>Program kişiye özeldir ve hekiminizin planına göre hazırlanır. İngiltere'nin ulusal rehberi, bel ağrısı ve siyatikte kişiye özel bilgilendirmeyi, normal aktivitelere devam etmeye teşviki ve egzersiz programlarını önerir; manuel terapinin ise yalnızca egzersizi de içeren bir programın parçası olarak düşünülmesini belirtir [4]. Aynı rehber bel korsesi ve kemer kullanılmasını önermez [4].</p>
+<p>İlk görüşmede ağrınızın ne zamandır sürdüğü, nereye yayıldığı, hangi hareketlerle arttığı ve günlük hayatınızı nasıl etkilediği konuşulur. Seanslarda genellikle şunlara odaklanılır:</p>
+<ul>
+<li><strong>Değerlendirme:</strong> Ağrınızı artıran ve azaltan hareketler, bacaklardaki his ve kas gücü ile oturma, çalışma ve kaldırma alışkanlıklarınız incelenir.</li>
+<li><strong>Egzersiz:</strong> Bel ve karın kaslarını güçlendiren, beli koruyarak hareket etmeyi öğreten egzersizler [1][4]. Egzersizlerin türü ve zorluğu kişinin durumuna göre belirlenir, zamanla değiştirilir.</li>
+<li><strong>Manuel terapi:</strong> Bel ve kalça çevresindeki eklem ve yumuşak dokulara yönelik elle uygulanan teknikler; egzersiz programıyla birlikte uygulanır [4].</li>
 <li><strong>Günlük hayat önerileri:</strong> Yerden yük kaldırma, uzun oturma ve uyku pozisyonu gibi konularda size özel öneriler.</li>
+<li><strong>Kinezyolojik bantlama:</strong> Gerektiğinde destekleyici olarak uygulanabilir.</li>
 <li><strong>Ev programı:</strong> Seans aralarında yapacağınız egzersizler yazılı olarak verilir.</li>
 </ul>
+<p>Program sırasında bacaktaki uyuşma ya da güçsüzlük artarsa veya yeni bir şikâyet ortaya çıkarsa fizyoterapistiniz sizi yeniden hekiminize yönlendirir.</p>
 <h2>Günlük hayatta nelere dikkat edilebilir?</h2>
 <ul>
-<li>Uzun süre oturuyorsanız 30–45 dakikada bir kalkıp birkaç dakika yürüyün.</li>
-<li>Yerden bir şey alırken belden eğilmek yerine dizlerinizi bükün, yükü vücudunuza yakın tutun.</li>
-<li>Hekiminiz aksini söylemedikçe tamamen yatakta kalmak yerine ağrının izin verdiği ölçüde hareketli kalmaya çalışın.</li>
+<li>Hekiminiz aksini söylemedikçe yatakta kalmak yerine ağrının izin verdiği ölçüde hareketli kalın; yalnızca ağrı çok şiddetliyse dinlenin [3][4].</li>
+<li>Yürüyüş ve yüzme gibi hafif etkinlikler iyileşmeyi destekleyebilir; ağrıyı artırmadığı sürece hareket etmeye devam edin [3].</li>
+<li>Uzun süre oturmaktan kaçının; ara verin ve yavaş hareket edin [1].</li>
+<li>Özellikle öne eğilme ve yük kaldırma gibi ağrıyı artıran hareketleri bir süre sınırlayın [1].</li>
+<li>Yük kaldırırken dizlerinizi bükün, gücü bacaklarınızdan alın, yükü vücudunuza yakın tutun ve kaldırırken gövdenizi döndürmeyin [1][2][3].</li>
+<li>Düzenli egzersizle karın ve sırt kaslarınızı güçlendirin; güçlü gövde kasları omurgayı destekler [2].</li>
+<li>Sağlıklı kilonuzu korumaya çalışın [2].</li>
+<li>Sigara içiyorsanız bırakmak için destek alın; nikotinin disk dokusunu zayıflattığı bildirilir [3].</li>
+<li>Size verilen egzersizleri düzenli yapın; bir hareket bacaktaki ağrıyı ya da uyuşmayı belirgin biçimde artırıyorsa bırakın ve fizyoterapistinize ya da hekiminize danışın.</li>
 </ul>
 <h2>Ne zaman vakit kaybetmeden hekime başvurmalı?</h2>
-<p>İdrar ya da dışkı kontrolünde zorlanma, kasık ve makat çevresinde uyuşma, bacakta hızla artan güçsüzlük ya da ayak bileğini kaldıramama, ateşle birlikte bel ağrısı ya da bir düşme sonrası başlayan şiddetli ağrı varsa beklemeden hekiminize ya da acil servise başvurun.</p></div>
+<p>Bel fıtığı nadiren belin alt kısmındaki sinir demetinin tamamına baskı yapabilir. Kauda ekina sendromu denen bu durum acil tedavi gerektirir; tedavi gecikirse kalıcı güçsüzlük ya da felç gelişebilir [1][2].</p>
+<p>Bel ağrısıyla birlikte şunlardan biri varsa beklemeden 112’yi arayın ya da acil servise başvurun [2][3]:</p>
+<ul>
+<li>Kasıkta, iç bacaklarda ya da makat çevresinde uyuşma veya his kaybı</li>
+<li>İdrar yapamama</li>
+<li>İdrar ya da dışkı kontrolünde sorun</li>
+<li>Bir ya da iki bacakta his kaybı</li>
+<li>Giderek kötüleşen güçsüzlük ya da uyuşma</li>
+<li>Trafik kazası gibi ciddi bir kaza sonrasında başlayan ağrı</li>
+</ul>
+<p>Bu durumda araç kullanmayın; birinden sizi götürmesini isteyin ya da 112’yi arayın [3].</p>
+<p>Bel ağrısıyla birlikte şunlar varsa da vakit kaybetmeden hekiminize başvurun [3]:</p>
+<ul>
+<li>Yüksek ateş, üşüme ya da titreme</li>
+<li>Açıklanamayan kilo kaybı</li>
+<li>Belde şişlik</li>
+<li>Geceleri artan ağrı</li>
+<li>Birkaç haftada azalmayan ağrı</li>
+</ul>
+<p>Belinizdeki ya da boynunuzdaki ağrı kola veya bacağa yayılıyorsa ya da uyuşma, karıncalanma veya güçsüzlük varsa da hekiminize danışın [2].</p></div>
 <p class="not">Bu yazı genel bilgilendirme amaçlıdır; tanı ve tedavi yerine geçmez.</p>
-<section class="kay"><h2>Kaynaklar</h2><ol><li><a href="https://www.nhs.uk/conditions/slipped-disc/" rel="noopener" target="_blank">NHS: Slipped disc</a></li><li><a href="https://www.mayoclinic.org/diseases-conditions/herniated-disk/symptoms-causes/syc-20354095" rel="noopener" target="_blank">Mayo Clinic: Herniated disk</a></li></ol></section>
+<section class="kay"><h2>Kaynaklar</h2><ol><li><a href="https://www.orthoinfo.org/diseases--conditions/herniated-disk-in-the-lower-back/" rel="noopener" target="_blank">AAOS OrthoInfo — Herniated Disk in the Lower Back</a></li><li><a href="https://www.mayoclinic.org/diseases-conditions/herniated-disk/symptoms-causes/syc-20354095" rel="noopener" target="_blank">Mayo Clinic — Herniated disk: Symptoms and causes</a></li><li><a href="https://www.nhs.uk/conditions/slipped-disc/" rel="noopener" target="_blank">NHS — Slipped disc</a></li><li><a href="https://www.nice.org.uk/guidance/ng59" rel="noopener" target="_blank">NICE — Low back pain and sciatica in over 16s: assessment and management (NG59)</a></li></ol></section>
 </article>
-<section class="ilgili"><h2>Diğer yazılar</h2><div class="liste"><a class="kart" href="/blog/meniskus/"><h3>Menisküs yırtığı nedir, fizyoterapide neler yapılır?</h3></a><a class="kart" href="/blog/donuk-omuz/"><h3>Donuk omuz nedir, fizyoterapide neler yapılır?</h3></a><a class="kart" href="/blog/boyun-duzlesmesi/"><h3>Boyun düzleşmesi nedir, fizyoterapide neler yapılır?</h3></a></div></section></main>
+<section class="ilgili"><h2>Diğer yazılar</h2><div class="liste"><a class="kart" href="/blog/siyatik-agrisi/"><h3>Siyatik ağrısı nedir, fizyoterapide neler yapılır?</h3></a><a class="kart" href="/blog/boyun-fitigi/"><h3>Boyun fıtığı nedir, fizyoterapide neler yapılır?</h3></a><a class="kart" href="/blog/bel-duzlesmesi/"><h3>Bel düzleşmesi nedir, fizyoterapide neler yapılır?</h3></a></div></section></main>
 <footer class="band dark"><div class="wrap"><div>
 <p><b>Fizyoterapist Hasan Acı</b> · Çamlık Mah. Efes Sk. No: 33-35 K:1 D:2, Çekmeköy / İstanbul · 0532 704 37 96</p>
 <p class="soft">Bu sitedeki bilgiler genel bilgilendirme amaçlıdır; tanı ve tedavi yerine geçmez. Şikâyetiniz varsa bir sağlık profesyoneline danışın. <a href="/#kvkk">KVKK aydınlatma metni</a></p>
@@ -215,29 +254,12 @@ as.forEach(a=>{const r=a.getAttribute('href')||'';if(r==='/blog/'&&location.path
  const id=r.startsWith('#')?r.slice(1):(home&&r.startsWith('/#')?r.slice(2):'');const el=id&&document.getElementById(id);if(el)map.set(el,a)});
 if(map.size&&'IntersectionObserver'in window){const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){as.forEach(x=>x.classList.remove('on'));map.get(e.target).classList.add('on')}})},{rootMargin:'-35% 0px -60% 0px'});map.forEach((a,el)=>io.observe(el))}
 })();</script>
-<style>@media(min-width:1000px){#cerez{left:248px!important}}</style>
-<div id="cerez" role="dialog" aria-live="polite" aria-label="Çerez tercihi" hidden
-  style="position:fixed;left:12px;right:12px;bottom:84px;z-index:9999;max-width:560px;margin:0 auto;background:#0C1716;color:#E9E4D8;border:1px solid #2a3f39;border-radius:16px;padding:16px 18px;font:15px/1.5 Inter,system-ui,sans-serif;box-shadow:0 12px 40px #0008">
-  <p style="margin:0 0 12px">Sitenin nasıl kullanıldığını ölçmek için, onayınız olursa Google Analytics ve Google Ads çerezleri kullanılır. <a href="/#kvkk" style="color:#7FD1B9">Ayrıntılar</a></p>
-  <div style="display:flex;gap:8px;flex-wrap:wrap">
-    <button type="button" id="cerez-kabul" style="min-height:44px;padding:8px 18px;border-radius:999px;border:0;background:#F2A541;color:#1b1408;font:600 15px Inter,system-ui,sans-serif;cursor:pointer">Kabul et</button>
-    <button type="button" id="cerez-red" style="min-height:44px;padding:8px 18px;border-radius:999px;border:1.5px solid #3c4f4a;background:none;color:#E9E4D8;font:600 15px Inter,system-ui,sans-serif;cursor:pointer">Reddet</button>
-  </div>
-</div>
 <script>
 {
-  const kutu = document.getElementById('cerez');
-  let secim = null;
-  try { secim = localStorage.getItem('cerez_onayi'); } catch (e) {}
-  if (!secim) kutu.hidden = false;
-  const kaydet = deger => { try { localStorage.setItem('cerez_onayi', deger); } catch (e) {} kutu.hidden = true; };
-  document.getElementById('cerez-kabul').addEventListener('click', () => {
-    gtag('consent', 'update', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'denied', analytics_storage: 'granted' });
-    kaydet('kabul');
-  });
-  document.getElementById('cerez-red').addEventListener('click', () => kaydet('red'));
+  // Çerez kutusu kaldırıldı (22.12.2026): analiz ve reklam çerezi kullanılmaz, eski onay kaydı silinir
+  try { localStorage.removeItem('cerez_onayi'); } catch (e) {}
 
-  // Telefon ve WhatsApp tıklamalarını ölç (onay yoksa Google çerezsiz, anonim sinyal olarak işler)
+  // Telefon ve WhatsApp tıklamalarını ölç (çerez yazılmaz; Google çerezsiz sinyal olarak işler)
   document.addEventListener('click', e => {
     const a = e.target.closest && e.target.closest('a[href]');
     if (!a) return;
