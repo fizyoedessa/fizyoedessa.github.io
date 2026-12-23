@@ -5,18 +5,8 @@
     ad_storage: 'denied',
     ad_user_data: 'denied',
     ad_personalization: 'denied',
-    analytics_storage: 'denied',
-    wait_for_update: 500
+    analytics_storage: 'denied'
   });
-  try {
-    var c = localStorage.getItem('cerez_onayi');
-    if (c === 'kabul') {
-      gtag('consent', 'update', {
-        ad_storage: 'granted', ad_user_data: 'granted',
-        ad_personalization: 'denied', analytics_storage: 'granted'
-      });
-    }
-  } catch (e) {}
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-67CP59Y13E"></script>
 <script>
