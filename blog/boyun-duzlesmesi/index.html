@@ -8,18 +8,8 @@
     ad_storage: 'denied',
     ad_user_data: 'denied',
     ad_personalization: 'denied',
-    analytics_storage: 'denied',
-    wait_for_update: 500
+    analytics_storage: 'denied'
   });
-  try {
-    var c = localStorage.getItem('cerez_onayi');
-    if (c === 'kabul') {
-      gtag('consent', 'update', {
-        ad_storage: 'granted', ad_user_data: 'granted',
-        ad_personalization: 'denied', analytics_storage: 'granted'
-      });
-    }
-  } catch (e) {}
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-67CP59Y13E"></script>
 <script>
@@ -41,7 +31,7 @@
 <meta name="theme-color" content="#0C1716">
 <meta name="author" content="Hasan Acı, Fizyoterapist">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Boyun düzleşmesi nedir, fizyoterapide neler yapılır?", "description": "Boyun düzleşmesi nedir, hangi şikâyetlerle görülür, günlük hayatta nelere dikkat edilir?", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "inLanguage": "tr-TR", "mainEntityOfPage": "https://hasanaci.com/blog/boyun-duzlesmesi/", "image": "https://hasanaci.com/og.png", "citation": ["https://pmc.ncbi.nlm.nih.gov/articles/PMC5324370/", "https://pubmed.ncbi.nlm.nih.gov/17115202/"], "author": {"@type": "Person", "name": "Hasan Acı", "jobTitle": "Fizyoterapist", "url": "https://hasanaci.com/", "@id": "https://hasanaci.com/#hasan-aci"}, "publisher": {"@type": "Physiotherapy", "name": "Fizyoterapist Hasan Acı", "url": "https://hasanaci.com/", "@id": "https://hasanaci.com/#isletme"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Ana sayfa", "item": "https://hasanaci.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://hasanaci.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Boyun düzleşmesi nedir, fizyoterapide neler yapılır?", "item": "https://hasanaci.com/blog/boyun-duzlesmesi/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Boyun düzleşmesi nedir, fizyoterapide neler yapılır?", "description": "Boyun düzleşmesi nedir, hangi şikâyetlerle görülür, günlük hayatta nelere dikkat edilir?", "datePublished": "2026-12-07", "dateModified": "2026-12-22", "inLanguage": "tr-TR", "mainEntityOfPage": "https://hasanaci.com/blog/boyun-duzlesmesi/", "image": "https://hasanaci.com/og.png", "citation": ["https://pmc.ncbi.nlm.nih.gov/articles/PMC5324370/", "https://www.mayoclinic.org/diseases-conditions/neck-pain/symptoms-causes/syc-20375581", "https://www.nhs.uk/conditions/neck-pain-and-stiff-neck/", "https://www.nhs.uk/conditions/cervical-spondylosis/"], "author": {"@type": "Person", "name": "Hasan Acı", "jobTitle": "Fizyoterapist", "url": "https://hasanaci.com/", "@id": "https://hasanaci.com/#hasan-aci"}, "publisher": {"@type": "Physiotherapy", "name": "Fizyoterapist Hasan Acı", "url": "https://hasanaci.com/", "@id": "https://hasanaci.com/#isletme"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Ana sayfa", "item": "https://hasanaci.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://hasanaci.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Boyun düzleşmesi nedir, fizyoterapide neler yapılır?", "item": "https://hasanaci.com/blog/boyun-duzlesmesi/"}]}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
@@ -126,38 +116,88 @@ nav .links::-webkit-scrollbar{display:none}nav .links a{flex:none;white-space:no
 <p class="crumb"><a href="/">Ana sayfa</a> › <a href="/blog/">Blog</a></p>
 <h1>Boyun düzleşmesi nedir, fizyoterapide neler yapılır?</h1>
 <p class="meta">Fizyoterapist Hasan Acı · 7 Aralık 2026</p>
-<div class="gov"><p>Boyun düzleşmesi, boyun omurlarının normalde hafif içe doğru olan kavisinin azalması ya da kaybolmasıdır. Genellikle bir röntgen ya da MR raporunda "servikal lordozda azalma" ya da "düzleşme" olarak yazılır. Tanıyı hekiminiz koyar; fizyoterapi, hekiminizin planına göre boynun hareketini ve duruşu desteklemeye odaklanır.</p>
+<div class="gov"><p>Boyun düzleşmesi, boyun omurlarının yandan bakıldığında normalde hafif içe doğru olan kavisinin azalması ya da kaybolmasıdır [1]. Genellikle bir röntgen ya da MR raporunda "servikal lordozda azalma" ya da "düzleşme" olarak yazılır. Tanıyı hekiminiz koyar; fizyoterapi, hekiminizin planına göre boynun hareketini, boyun ve sırt kaslarının dayanıklılığını ve duruşu desteklemeye odaklanır.</p>
+<h2>Boynun kavisi nedir?</h2>
+<p>Omurga yandan bakıldığında dümdüz bir çizgi değildir. Boyun bölgesinde hafifçe içe doğru bir kavis bulunur; buna servikal lordoz denir [1]. Bu kavis azaldığında omurga düzleşir, daha ileri durumlarda ise ters yöne, yani dışa doğru dönebilir [1]. Kavisin ne kadar azaldığı en güvenilir biçimde ayakta, yandan çekilen röntgenlerle ölçülür [1].</p>
+<p>Mayo Clinic'in benzetmesiyle baş, boynun üzerinde "tee üzerindeki golf topu" gibi dengede durmalıdır [2]. Baş uzun süre öne doğru eğik kaldığında boyundaki kas, eklem ve diskler üzerindeki yük artar [2].</p>
+<h2>Boyun düzleşmesi her zaman ağrı yapar mı?</h2>
+<p>Hayır. Görüntülemede boyun düzleşmesi görülen herkes şikâyet yaşamaz. Bir derlemede, hiçbir şikâyeti olmayan kişilerin yaklaşık beşte birinde de boyun kavisinde değişiklik bulunduğu aktarılmaktadır [1].</p>
+<p>Araştırmaların çoğu, boyun kavisindeki azalma ile boyun ağrısı arasında açık bir ilişki bulamamıştır [1]. Bazı araştırmacılar, boyun ağrısı olan kişilerde görülen kavis değişikliklerinin tesadüfi olabileceğini belirtmiştir [1]. Uzun süreli bir takip çalışmasında da kişilerin şikâyetlerindeki düzelme, röntgendeki kavis değişimiyle örtüşmemiştir [1].</p>
+<p>Bu nedenle raporunuzda "düzleşme" yazması tek başına endişe verici değildir. Görüntüyü şikâyetleriniz ve muayene bulgularınızla birlikte hekiminiz yorumlar.</p>
 <h2>Hangi şikâyetlerle görülür?</h2>
-<p>Boyun düzleşmesi olan herkes şikâyet yaşamaz. Şikâyet olduğunda en sık duyulanlar şunlardır:</p>
+<p>Şikâyet olduğunda bunlar genellikle boyun ağrısının genel belirtileridir [2]:</p>
 <ul>
-<li>Ense ve omuzlarda ağrı, gerginlik</li>
-<li>Boynu çevirirken ya da eğerken kısıtlılık</li>
-<li>Gün sonunda artan yorgunluk hissi ve ensede kulunç</li>
-<li>Bazı kişilerde ense kaynaklı baş ağrısı</li>
+<li>Başı uzun süre aynı pozisyonda tutunca artan ağrı; örneğin araç kullanırken ya da bilgisayar başında [2]</li>
+<li>Ense ve omuzlarda kas gerginliği ve kasılmalar [2]</li>
+<li>Başı çevirirken ya da eğerken kısıtlılık [2]</li>
+<li>Bazı kişilerde baş ağrısı [2]</li>
 </ul>
+<p>Ağrının kola yayılması, kolda uyuşma, karıncalanma ya da güçsüzlük ise boyun düzleşmesinden çok sinir sıkışması gibi başka bir nedeni düşündürebilir; bu durumda hekiminize başvurun [2][3].</p>
 <h2>Neden olur?</h2>
-<p>Uzun süre öne eğik çalışmak, telefona aşağı bakarak uzun süre vakit geçirmek ve hareketsizlik en sık ilişkilendirilen etkenlerdir. Kas gerginliği, geçirilmiş bir boyun zorlanması ya da omurgadaki başka değişiklikler de bu görüntüye eşlik edebilir. Sizin durumunuzdaki nedeni hekiminiz değerlendirir.</p>
+<p>Boyun kavisinin neden azaldığı her zaman bilinmez; araştırmalar bu konuda kesin bir neden ortaya koyamamıştır [1]. Örneğin, düzleşmenin kas kasılmasına bağlı olduğu düşüncesi araştırmalarda desteklenmemiştir [1]. Yaşla birlikte omurgadaki değişiklikler, geçirilmiş yaralanmalar ve boyun ameliyatları da kavisi etkileyebilir [1].</p>
+<p>Boyun ağrısının kendisi ise bazı etkenlerle ilişkilendirilir [2]:</p>
+<ul>
+<li>Uzun süre öne eğilerek bilgisayar ya da telefon kullanmak; bir çalışmada günde altı saatten fazla hareketsiz oturan kişilerde boyun ağrısının daha sık görüldüğü bildirilmiştir [2]</li>
+<li>Boynu sürekli aynı şekilde hareket ettiren işler [2]</li>
+<li>40 yaşın üzerinde olmak [2]</li>
+<li>Stres; boyun kaslarını gerginleştirebilir [2]</li>
+<li>Geçirilmiş düşme, spor ya da trafik kazası yaralanmaları [2]</li>
+</ul>
+<h2>Seyri nasıldır?</h2>
+<p>Boyun ağrısının çoğu birkaç hafta içinde geçer [3]. Röntgendeki kavis değişikliği ise şikâyetlerin seyriyle her zaman paralel gitmez; uzun süreli bir takipte kişilerin şikâyetlerindeki düzelmenin kavis değişimiyle örtüşmediği görülmüştür [1]. Bu nedenle takipte asıl önemli olan, ağrınızın, boyun hareketlerinizin ve günlük hayatınızın nasıl seyrettiğidir.</p>
+<h2>Raporunuzda "düzleşme" yazıyorsa</h2>
+<ul>
+<li>Bulgunun tek başına bir hastalık anlamına gelmediğini bilin; hiç şikâyeti olmayan pek çok kişide de görülebilir [1].</li>
+<li>Şikâyetlerinizi ve raporunuzu hekiminizle birlikte değerlendirin; tanıyı ve tedavi planını hekiminiz belirler.</li>
+<li>Ağrınız varsa boynunuzu hareketsiz bırakmak yerine, hekiminizin ve fizyoterapistinizin önerdiği ölçüde hareket ettirmeye devam edin [3].</li>
+<li>Günlük alışkanlıklarınıza, özellikle uzun süre öne eğik çalışma ve telefon kullanma süresine dikkat edin [2].</li>
+</ul>
 <h2>Fizyoterapide neler yapılır?</h2>
-<p>Program kişiye özeldir ve hekiminizin planına göre hazırlanır. Seanslarda genellikle şunlara odaklanılır:</p>
+<p>Program kişiye özeldir ve hekiminizin planına göre hazırlanır. Amaç röntgendeki kavisi düzeltmeye çalışmaktan çok, boynun rahat hareket etmesini, kasların dayanıklılığını ve günlük hayatta boynu doğru kullanmayı desteklemektir. Kavisi yeniden kazandırmaya yönelik yaklaşımların yararı araştırmalarda henüz netleşmemiştir [1].</p>
+<p>İlk görüşmede şikâyetlerinizin ne zamandır sürdüğü, hangi pozisyonlarda arttığı ve günlük hayatınızı nasıl etkilediği konuşulur. Seanslarda genellikle şunlara odaklanılır:</p>
 <ul>
 <li><strong>Duruş değerlendirmesi:</strong> Oturma, çalışma ve telefon kullanma alışkanlıklarınız incelenir.</li>
 <li><strong>Manuel terapi:</strong> Boyun ve sırttaki eklem ve yumuşak dokulara yönelik elle uygulanan teknikler.</li>
-<li><strong>Egzersiz:</strong> Boynun derin kaslarını ve sırt kaslarını güçlendiren, hareket açıklığını destekleyen hareketler.</li>
+<li><strong>Egzersiz:</strong> Boynun derin kaslarını ve sırt kaslarını güçlendiren, boynun esnekliğini ve hareket açıklığını destekleyen egzersizler [3]. Egzersizlerin türü ve zorluğu kişinin durumuna göre belirlenir, zamanla değiştirilir.</li>
+<li><strong>Duruş ve hareket eğitimi:</strong> Masa başında, telefon kullanırken ve çanta taşırken boynunuzu nasıl kullanacağınıza yönelik öneriler [2].</li>
+<li><strong>Kinezyolojik bantlama:</strong> Gerektiğinde destekleyici olarak uygulanabilir.</li>
 <li><strong>Ev programı:</strong> Seans aralarında yapacağınız egzersizler yazılı olarak verilir.</li>
 </ul>
 <h2>Günlük hayatta nelere dikkat edilebilir?</h2>
 <ul>
-<li>Ekranın üst kenarını göz hizasına getirin.</li>
-<li>30–45 dakikada bir kalkıp birkaç dakika hareket edin.</li>
-<li>Telefonu aşağıya eğilmek yerine göz hizasına yaklaştırın.</li>
-<li>Yastığınız başınızı ne çok yukarı kaldırmalı ne de aşağıda bırakmalı; boynunuz omurganızla aynı hizada kalmalı.</li>
+<li>Dik oturun; omuzlarınız kalçalarınızın, kulaklarınız omuzlarınızın üzerinde olsun [2].</li>
+<li>Bilgisayar ekranını göz hizasına getirin; otururken dizleriniz kalçanızdan biraz aşağıda olsun ve kolçakları kullanın [2].</li>
+<li>Telefon ve tableti aşağı bakmak yerine göz hizasına kaldırın [2].</li>
+<li>Boynunuzu uzun süre aynı pozisyonda tutmayın; bilgisayar başında ya da uzun yolculuklarda sık sık kalkıp hareket edin ve boyun ile omuzlarınızı esnetin [2][3].</li>
+<li>Uyurken başınızı ve boynunuzu vücudunuzla aynı hizada tutun; alçak ve sert bir yastık tercih edin, yüzüstü yatmaktan kaçının [2][3].</li>
+<li>Ağır çantaları tek omzunuzda taşımayın; yükü hafif tutun ya da yükü iki omza eşit dağıtan bir sırt çantası kullanın [2].</li>
+<li>Sigara içiyorsanız bırakmak için destek alın; sigara boyun ağrısı riskini artırır [2].</li>
+<li>Gün içinde hareketli kalın; çok oturuyorsanız gününüze daha fazla hareket ekleyin [2].</li>
+<li>Stres boyun kaslarını gerginleştirebilir; gün içinde kısa molalar vermek ve gevşemeye zaman ayırmak bazı kişilere iyi gelir [2].</li>
+<li>Boynunuzu hareket ettiremeyecek kadar ağrınız varsa araç ya da bisiklet kullanmayın [3].</li>
+<li>Hekiminiz aksini söylemedikçe boyunluk kullanmak yerine boynunuzu hareket ettirmeye devam edin [3].</li>
 </ul>
 <h2>Ne zaman vakit kaybetmeden hekime başvurmalı?</h2>
-<p>Kolda ya da elde hızla artan güçsüzlük veya uyuşma, yürürken dengesizlik, şiddetli baş dönmesi, bir düşme ya da kaza sonrası başlayan boyun ağrısı, ateşle birlikte boyun sertliği varsa beklemeden hekiminize ya da acil servise başvurun.</p></div>
+<p>Bir trafik kazası, dalış kazası ya da düşme sonrasında şiddetli boyun ağrısı başladıysa beklemeden acil servise başvurun [2].</p>
+<p>Şunlardan biri varsa beklemeden 112’yi arayın ya da acil servise başvurun [4]:</p>
+<ul>
+<li>Yürürken yeni başlayan zorluk</li>
+<li>İdrar ya da dışkı kontrolünde sorun</li>
+<li>Düğme iliklemek gibi işlerde aniden ortaya çıkan beceriksizlik</li>
+<li>Yüzde kayma, iki kolu birden kaldırıp tutamama ya da konuşma güçlüğü</li>
+</ul>
+<p>Şunlar varsa da vakit kaybetmeden hekiminize başvurun:</p>
+<ul>
+<li>Çok şiddetli ya da aniden başlayıp hızla artan boyun ağrısı [2][4]</li>
+<li>Kollara ya da bacaklara yayılan ağrı [2]</li>
+<li>Ağrıyla birlikte baş ağrısı, uyuşma, karıncalanma ya da güçsüzlük [2]</li>
+<li>Kollarda ya da bacaklarda ağırlık hissi [4]</li>
+</ul>
+<p>Ağrınız birkaç gün içinde azalmıyorsa ya da birkaç haftadan uzun sürüyorsa da hekiminize danışın [2][3].</p></div>
 <p class="not">Bu yazı genel bilgilendirme amaçlıdır; tanı ve tedavi yerine geçmez.</p>
-<section class="kay"><h2>Kaynaklar</h2><ol><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5324370/" rel="noopener" target="_blank">Loss of cervical lordosis: What is the prognosis? (Journal of Craniovertebral Junction &amp; Spine, 2017)</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/17115202/" rel="noopener" target="_blank">The association between cervical spine curvature and neck pain (European Spine Journal, 2007)</a></li></ol></section>
+<section class="kay"><h2>Kaynaklar</h2><ol><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5324370/" rel="noopener" target="_blank">Loss of cervical lordosis: What is the prognosis? Journal of Craniovertebral Junction and Spine, 2017</a></li><li><a href="https://www.mayoclinic.org/diseases-conditions/neck-pain/symptoms-causes/syc-20375581" rel="noopener" target="_blank">Mayo Clinic — Neck pain: Symptoms and causes</a></li><li><a href="https://www.nhs.uk/conditions/neck-pain-and-stiff-neck/" rel="noopener" target="_blank">NHS — Neck pain and stiff neck</a></li><li><a href="https://www.nhs.uk/conditions/cervical-spondylosis/" rel="noopener" target="_blank">NHS — Cervical spondylosis</a></li></ol></section>
 </article>
-<section class="ilgili"><h2>Diğer yazılar</h2><div class="liste"><a class="kart" href="/blog/meniskus/"><h3>Menisküs yırtığı nedir, fizyoterapide neler yapılır?</h3></a><a class="kart" href="/blog/donuk-omuz/"><h3>Donuk omuz nedir, fizyoterapide neler yapılır?</h3></a><a class="kart" href="/blog/bel-fitigi/"><h3>Bel fıtığı nedir, fizyoterapide neler yapılır?</h3></a></div></section></main>
+<section class="ilgili"><h2>Diğer yazılar</h2><div class="liste"><a class="kart" href="/blog/siyatik-agrisi/"><h3>Siyatik ağrısı nedir, fizyoterapide neler yapılır?</h3></a><a class="kart" href="/blog/boyun-fitigi/"><h3>Boyun fıtığı nedir, fizyoterapide neler yapılır?</h3></a><a class="kart" href="/blog/bel-duzlesmesi/"><h3>Bel düzleşmesi nedir, fizyoterapide neler yapılır?</h3></a></div></section></main>
 <footer class="band dark"><div class="wrap"><div>
 <p><b>Fizyoterapist Hasan Acı</b> · Çamlık Mah. Efes Sk. No: 33-35 K:1 D:2, Çekmeköy / İstanbul · 0532 704 37 96</p>
 <p class="soft">Bu sitedeki bilgiler genel bilgilendirme amaçlıdır; tanı ve tedavi yerine geçmez. Şikâyetiniz varsa bir sağlık profesyoneline danışın. <a href="/#kvkk">KVKK aydınlatma metni</a></p>
@@ -215,29 +255,12 @@ as.forEach(a=>{const r=a.getAttribute('href')||'';if(r==='/blog/'&&location.path
  const id=r.startsWith('#')?r.slice(1):(home&&r.startsWith('/#')?r.slice(2):'');const el=id&&document.getElementById(id);if(el)map.set(el,a)});
 if(map.size&&'IntersectionObserver'in window){const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){as.forEach(x=>x.classList.remove('on'));map.get(e.target).classList.add('on')}})},{rootMargin:'-35% 0px -60% 0px'});map.forEach((a,el)=>io.observe(el))}
 })();</script>
-<style>@media(min-width:1000px){#cerez{left:248px!important}}</style>
-<div id="cerez" role="dialog" aria-live="polite" aria-label="Çerez tercihi" hidden
-  style="position:fixed;left:12px;right:12px;bottom:84px;z-index:9999;max-width:560px;margin:0 auto;background:#0C1716;color:#E9E4D8;border:1px solid #2a3f39;border-radius:16px;padding:16px 18px;font:15px/1.5 Inter,system-ui,sans-serif;box-shadow:0 12px 40px #0008">
-  <p style="margin:0 0 12px">Sitenin nasıl kullanıldığını ölçmek için, onayınız olursa Google Analytics ve Google Ads çerezleri kullanılır. <a href="/#kvkk" style="color:#7FD1B9">Ayrıntılar</a></p>
-  <div style="display:flex;gap:8px;flex-wrap:wrap">
-    <button type="button" id="cerez-kabul" style="min-height:44px;padding:8px 18px;border-radius:999px;border:0;background:#F2A541;color:#1b1408;font:600 15px Inter,system-ui,sans-serif;cursor:pointer">Kabul et</button>
-    <button type="button" id="cerez-red" style="min-height:44px;padding:8px 18px;border-radius:999px;border:1.5px solid #3c4f4a;background:none;color:#E9E4D8;font:600 15px Inter,system-ui,sans-serif;cursor:pointer">Reddet</button>
-  </div>
-</div>
 <script>
 {
-  const kutu = document.getElementById('cerez');
-  let secim = null;
-  try { secim = localStorage.getItem('cerez_onayi'); } catch (e) {}
-  if (!secim) kutu.hidden = false;
-  const kaydet = deger => { try { localStorage.setItem('cerez_onayi', deger); } catch (e) {} kutu.hidden = true; };
-  document.getElementById('cerez-kabul').addEventListener('click', () => {
-    gtag('consent', 'update', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'denied', analytics_storage: 'granted' });
-    kaydet('kabul');
-  });
-  document.getElementById('cerez-red').addEventListener('click', () => kaydet('red'));
+  // Çerez kutusu kaldırıldı (22.12.2026): analiz ve reklam çerezi kullanılmaz, eski onay kaydı silinir
+  try { localStorage.removeItem('cerez_onayi'); } catch (e) {}
 
-  // Telefon ve WhatsApp tıklamalarını ölç (onay yoksa Google çerezsiz, anonim sinyal olarak işler)
+  // Telefon ve WhatsApp tıklamalarını ölç (çerez yazılmaz; Google çerezsiz sinyal olarak işler)
   document.addEventListener('click', e => {
     const a = e.target.closest && e.target.closest('a[href]');
     if (!a) return;
